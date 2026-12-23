@@ -89,15 +89,10 @@
     <defName>TM_AC_Gene_AetherResonance</defName>
     <label>aether resonance</label>
     <labelShortAdj>resonant</labelShortAdj>
-    <description>An archite resonance core attunes the carrier directly to RWoM's living Aether currents. Naturally awakens the Resonant racial magic class, raises ambient Aether overload tolerance by +80%, and amplifies mana regeneration and consciousness inside Pure Mana and Anima Grace flows. Replaces standalone psionic field grids.</description>
+    <description>An archite resonance core attunes the carrier directly to RWoM's living Aether currents. Naturally awakens one of the three Crystalloid racial magic classes (Resonant, Ekris, or Biolith) at random with equal chance, raises ambient Aether overload tolerance by +80%, and amplifies mana regeneration and consciousness inside Pure Mana and Anima Grace flows. Replaces standalone psionic field grids.</description>
     <iconPath>UI/Icons/Genes/Gene_PsychicAbilityExtreme</iconPath>
     <displayCategory>Archite</displayCategory>
     <displayOrderInCategory>211</displayOrderInCategory>
-    <forcedTraits>
-      <li>
-        <def>TM_AC_Resonant</def>
-      </li>
-    </forcedTraits>
     <statOffsets>
       <PsychicSensitivity>0.20</PsychicSensitivity>
     </statOffsets>

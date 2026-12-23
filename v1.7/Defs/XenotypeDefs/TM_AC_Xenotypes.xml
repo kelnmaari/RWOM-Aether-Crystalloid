@@ -4,8 +4,8 @@
   <XenotypeDef>
     <defName>TM_AC_Crystalloid</defName>
     <label>aetheric crystalloid</label>
-    <description>A silica-infused xenohuman lineage whose crystalline biology resonates natively with living Aether flows. Inheriting archite matrices rather than ordinary flesh, every Aetheric Crystalloid carries the Resonant racial magic class by default and resists bloodfeeding. Inspired by AtomicRavioli's Crystalloid.</description>
-    <descriptionShort>Crystalline xenohumans attuned to Aether currents with the Resonant racial magic class and silica archogenes.</descriptionShort>
+    <description>A silica-infused xenohuman lineage whose crystalline biology resonates natively with living Aether flows. Inheriting archite matrices rather than ordinary flesh, every Aetheric Crystalloid awakens one of three racial magic classes (Resonant, Ekris, or Biolith) at random with equal chance and resists bloodfeeding. Inspired by AtomicRavioli's Crystalloid.</description>
+    <descriptionShort>Crystalline xenohumans attuned to Aether currents with a randomly awakened racial magic class (Resonant, Ekris, or Biolith) and silica archogenes.</descriptionShort>
     <iconPath>UI/Icons/Xenotypes/Starjack</iconPath>
     <displayPriority>-780</displayPriority>
     <inheritable>true</inheritable>
@@ -29,7 +29,7 @@
   <XenotypeDef>
     <defName>TM_AC_Biolithic</defName>
     <label>aetheric biolithic</label>
-    <description>Semi-lithic descendants carrying diluted Crystalloid heritage. While lacking the full silica matrix and lithic ichor of pure Crystalloids, Biolithics retain crystalline hair hues, psychic attunement, and the Resonant spark.</description>
+    <description>Semi-lithic descendants carrying diluted Crystalloid heritage. While lacking the full silica matrix and lithic ichor of pure Crystalloids, Biolithics retain crystalline hair hues, psychic attunement, and the Aether Resonance gene that awakens one of the three racial magic classes (Resonant, Ekris, or Biolith).</description>
     <descriptionShort>Semi-lithic hybrids with crystalline hair hues, attunement, and Aether Resonance.</descriptionShort>
     <iconPath>UI/Icons/Xenotypes/Genie</iconPath>
     <displayPriority>-781</displayPriority>

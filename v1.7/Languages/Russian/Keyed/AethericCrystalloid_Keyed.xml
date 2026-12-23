@@ -24,4 +24,10 @@
   <TM_AC_Incubator_Progress>Инкубация Анима-Призмы: {0}%</TM_AC_Incubator_Progress>
   <TM_AC_Incubator_Hatched>Из инкубатора появилась мирная Анима-Призма!</TM_AC_Incubator_Hatched>
   <TM_AC_Incubator_Corrupted>Искажённый эфир повредил инкубатор — появилась враждебная Призма!</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>Для жертвоприношения нужна живая гуманоидная цель (не сам заклинатель).</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>Укажите Экрианский монолит (или Шпиль резонанса без Royalty).</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>Этот Экрис уже впитал максимум отголосков Тайн Экрии (5).</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>Требуется Экрианский осколок в цели или в инвентаре заклинателя.</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>Экрианский Генезис</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} влил чистый эфир в Экрианский осколок и сотворил нового Эфирного Кристаллоида: {PAWN_labelShort}.</TM_AC_Genesis_LetterText>
 </LanguageData>

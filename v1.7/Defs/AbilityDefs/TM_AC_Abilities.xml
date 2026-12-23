@@ -20,11 +20,13 @@
     </projectile>
   </ThingDef>
 
+  <!-- ==================== RESONANT (CRYSTALPATH) ==================== -->
+
   <!-- 1. Shatter Shard -->
   <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
     <defName>TM_AC_ShatterShard</defName>
     <label>Shatter Shard</label>
-    <uiIconPath>UI/arcanebolt</uiIconPath>
+    <uiIconPath>UI/AC_ShatterShard</uiIconPath>
     <description>Launch a razor shard of condensed Aether at a target. Gains bonus damage and armor penetration inside dense Pure Mana, Wild Surge, or Void Haze flows.</description>
     <manaCost>0.16</manaCost>
     <efficiencyReductionPercent>0.05</efficiencyReductionPercent>
@@ -57,7 +59,7 @@
   <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
     <defName>TM_AC_Envelop</defName>
     <label>Envelop</label>
-    <uiIconPath>UI/arcanebarrier</uiIconPath>
+    <uiIconPath>UI/AC_Envelop</uiIconPath>
     <description>Coat yourself or a nearby ally in a faceted crystalline barrier granting temporary armor and damage reduction. Stronger in Pure Mana or Anima Grace.</description>
     <manaCost>0.22</manaCost>
     <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
@@ -85,7 +87,7 @@
   <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
     <defName>TM_AC_Infusion</defName>
     <label>Aether Infusion</label>
-    <uiIconPath>UI/Heal</uiIconPath>
+    <uiIconPath>UI/AC_Infusion</uiIconPath>
     <description>Channel ambient Aether into yourself or an ally, sharpening consciousness, work speed, movement, and natural healing. Upgraded in dense flows or Anima Grace.</description>
     <manaCost>0.25</manaCost>
     <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
@@ -113,7 +115,7 @@
   <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
     <defName>TM_AC_ConjureCrystal</defName>
     <label>Conjure Crystal</label>
-    <uiIconPath>UI/ManaMine</uiIconPath>
+    <uiIconPath>UI/AC_ConjureCrystal</uiIconPath>
     <description>Condense local Aether into a volatile crystal node at the target cell. Pair with Detonate Crystal for a resonant blast; dissipates safely back into ambient Aether after a day.</description>
     <manaCost>0.28</manaCost>
     <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
@@ -141,7 +143,7 @@
   <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
     <defName>TM_AC_DetonateCrystal</defName>
     <label>Detonate Crystal</label>
-    <uiIconPath>UI/lightburst</uiIconPath>
+    <uiIconPath>UI/AC_DetonateCrystal</uiIconPath>
     <description>Shatter a conjured crystal node (or unleash a smaller resonant pulse at any targeted cell) for an Aetheric Blast. Empowered by Wild Surge and Void Haze.</description>
     <manaCost>0.30</manaCost>
     <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
@@ -169,7 +171,7 @@
   <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
     <defName>TM_AC_SummonThetaPrism</defName>
     <label>Summon Theta Prism</label>
-    <uiIconPath>UI/manavortex</uiIconPath>
+    <uiIconPath>UI/AC_SummonThetaPrism</uiIconPath>
     <description>Manifest a temporary levitating Theta Prism construct tethered to your resonance. Fights beside your colony before dissolving safely back into the Aether.</description>
     <manaCost>0.42</manaCost>
     <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
@@ -188,6 +190,356 @@
       <targetParams>
         <canTargetLocations>true</canTargetLocations>
         <canTargetPawns>false</canTargetPawns>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- ==================== EKRIS (EKRISPATH) ==================== -->
+
+  <!-- 7. Sacrifice -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Sacrifice</defName>
+    <label>Ekrian Sacrifice</label>
+    <uiIconPath>UI/AC_Sacrifice</uiIconPath>
+    <description>Drain a humanlike target's consciousness into the Aether, killing them to crystallize an Ekrian Shard (2 shards in strong Void Haze or Necrotic flows). Damages relations if used on non-hostiles.</description>
+    <manaCost>0.38</manaCost>
+    <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Sacrifice</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Sacrifice</abilityDef>
+      <warmupTime>2.5</warmupTime>
+      <SecondsToRecharge>120</SecondsToRecharge>
+      <range>6</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 8. Ekrian Commune -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_EkrianCommune</defName>
+    <label>Ekrian Commune</label>
+    <uiIconPath>UI/AC_EkrianCommune</uiIconPath>
+    <description>Channel deep echoes inside an Ekrian Monolith (or Resonance Spire without Royalty) to gain a permanent stack of Ekrian Secrets (max 5). Induces ~5h Ekrian Recoil instead of a prolonged coma; stacks 4-5 carry a small chance of psychosis.</description>
+    <manaCost>0.65</manaCost>
+    <efficiencyReductionPercent>0.10</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_EkrianCommune</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_EkrianCommune</abilityDef>
+      <warmupTime>5.0</warmupTime>
+      <SecondsToRecharge>180</SecondsToRecharge>
+      <range>6</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 9. Empower -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Empower</defName>
+    <label>Ekrian Empower</label>
+    <uiIconPath>UI/AC_Empower</uiIconPath>
+    <description>Consume an Ekrian Shard (targeted on the ground or carried in inventory) to enter an extended state of heightened speed, strength, pain suppression, and psychic acuity.</description>
+    <manaCost>0.40</manaCost>
+    <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Empower</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Empower</abilityDef>
+      <warmupTime>1.0</warmupTime>
+      <SecondsToRecharge>60</SecondsToRecharge>
+      <range>12</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetItems>true</canTargetItems>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 10. Genesis -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Genesis</defName>
+    <label>Ekrian Genesis</label>
+    <uiIconPath>UI/AC_Genesis</uiIconPath>
+    <description>Pour massive Aether into an Ekrian Shard (targeted or carried in inventory) to birth a new adult Aetheric Crystalloid colonist with their own randomly awakened racial class.</description>
+    <manaCost>0.85</manaCost>
+    <efficiencyReductionPercent>0.12</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Genesis</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Genesis</abilityDef>
+      <warmupTime>6.0</warmupTime>
+      <SecondsToRecharge>300</SecondsToRecharge>
+      <range>10</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetItems>true</canTargetItems>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 11. Devastate -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Devastate</defName>
+    <label>Devastate</label>
+    <uiIconPath>UI/AC_Devastate</uiIconPath>
+    <description>Release a wide concussive psychic shockwave at the target location (radius 6.5, caster immune). Grows wider and deadlier in Wild Surge or Void Haze flows.</description>
+    <manaCost>0.55</manaCost>
+    <efficiencyReductionPercent>0.10</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Devastate</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Devastate</abilityDef>
+      <warmupTime>1.5</warmupTime>
+      <SecondsToRecharge>65</SecondsToRecharge>
+      <range>32</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 12. Obliterate -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Obliterate</defName>
+    <label>Obliterate</label>
+    <uiIconPath>UI/AC_Obliterate</uiIconPath>
+    <description>Collapse a pinhole singularity inside a target for massive armor-piercing Void damage, unraveling weakened pawns (below 22% health) and damaged structures (below 30% HP). Stronger in Void Haze.</description>
+    <manaCost>0.70</manaCost>
+    <efficiencyReductionPercent>0.12</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Obliterate</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Obliterate</abilityDef>
+      <warmupTime>2.2</warmupTime>
+      <SecondsToRecharge>95</SecondsToRecharge>
+      <range>16</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- ==================== BIOLITH ==================== -->
+
+  <!-- 13. Exsanguinate -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Exsanguinate</defName>
+    <label>Exsanguinate</label>
+    <uiIconPath>UI/AC_Exsanguinate</uiIconPath>
+    <description>Drive microscopic crystal shards into wounds across hostile living targets in a 5-tile area, sharply accelerating blood loss. Lasts longer in Necrotic flows.</description>
+    <manaCost>0.26</manaCost>
+    <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Exsanguinate</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Exsanguinate</abilityDef>
+      <warmupTime>0.9</warmupTime>
+      <SecondsToRecharge>28</SecondsToRecharge>
+      <range>25</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 14. Tourniquet -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Tourniquet</defName>
+    <label>Crystalline Tourniquet</label>
+    <uiIconPath>UI/AC_Tourniquet</uiIconPath>
+    <description>Constrict injured limbs with flexible crystal bands, purging exsanguination and cutting bleeding to 15% at the cost of -20% manipulation.</description>
+    <manaCost>0.20</manaCost>
+    <efficiencyReductionPercent>0.05</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Tourniquet</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Tourniquet</abilityDef>
+      <warmupTime>0.8</warmupTime>
+      <SecondsToRecharge>24</SecondsToRecharge>
+      <range>16</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 15. Regeneration -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Regeneration</defName>
+    <label>Lithic Regeneration</label>
+    <uiIconPath>UI/AC_Regeneration</uiIconPath>
+    <description>Infuse a living ally or yourself with sustained Biolith healing, reducing bleeding and pain while gradually mending permanent scars. Extended inside Anima Grace flows.</description>
+    <manaCost>0.46</manaCost>
+    <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Regeneration</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Regeneration</abilityDef>
+      <warmupTime>1.5</warmupTime>
+      <SecondsToRecharge>75</SecondsToRecharge>
+      <range>14</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 16. Rapid Refresh -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_RapidRefresh</defName>
+    <label>Rapid Refresh</label>
+    <uiIconPath>UI/AC_RapidRefresh</uiIconPath>
+    <description>Trigger a brief, intense self-healing surge of lithic ichor for emergency combat recovery, sharply reducing bleeding and pain for 15 seconds.</description>
+    <manaCost>0.30</manaCost>
+    <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_RapidRefresh</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_RapidRefresh</abilityDef>
+      <warmupTime>0.35</warmupTime>
+      <SecondsToRecharge>42</SecondsToRecharge>
+      <range>1</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 17. Diminish -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Diminish</defName>
+    <label>Diminish</label>
+    <uiIconPath>UI/AC_Diminish</uiIconPath>
+    <description>Project a draining biolithic field across a 6.5-tile area, exhausting hostile organics and briefly stunning mechanoids while siphoning a fraction of mana back to the caster.</description>
+    <manaCost>0.38</manaCost>
+    <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Diminish</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Diminish</abilityDef>
+      <warmupTime>1.1</warmupTime>
+      <SecondsToRecharge>48</SecondsToRecharge>
+      <range>28</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 18. Wither -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Wither</defName>
+    <label>Wither</label>
+    <uiIconPath>UI/AC_Wither</uiIconPath>
+    <description>Crush a living target's vigor with intense biolithic stress, capping mobility and manipulation at 50% while draining hunger and rest. Extended in Necrotic or Void Haze flows.</description>
+    <manaCost>0.36</manaCost>
+    <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Wither</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Wither</abilityDef>
+      <warmupTime>0.7</warmupTime>
+      <SecondsToRecharge>40</SecondsToRecharge>
+      <range>22</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
       </targetParams>
     </MainVerb>
   </TorannMagic.TMAbilityDef>

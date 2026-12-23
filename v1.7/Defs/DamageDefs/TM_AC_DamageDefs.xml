@@ -66,4 +66,21 @@
     </additionalHediffs>
   </DamageDef>
 
+  <DamageDef ParentName="TM_AC_LocalInjuryBase">
+    <defName>TM_AC_Singularity</defName>
+    <label>singularity tear</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} was unraveled by a miniature singularity.</deathMessage>
+    <hediff>Cut</hediff>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Sharp</armorCategory>
+    <defaultDamage>55</defaultDamage>
+    <defaultArmorPenetration>0.65</defaultArmorPenetration>
+    <buildingDamageFactor>0.75</buildingDamageFactor>
+    <overkillPctToDestroyPart>0.25~0.85</overkillPctToDestroyPart>
+    <isRanged>true</isRanged>
+  </DamageDef>
+
 </Defs>

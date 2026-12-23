@@ -24,4 +24,10 @@
   <TM_AC_Incubator_Progress>Anima incubation: {0}%</TM_AC_Incubator_Progress>
   <TM_AC_Incubator_Hatched>An Anima Prism has emerged from the incubator!</TM_AC_Incubator_Hatched>
   <TM_AC_Incubator_Corrupted>Corrupted Aether twisted the incubator — a hostile Prism emerged!</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>Ekrian Sacrifice requires a living humanlike target other than the caster.</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>Target an Ekrian Monolith (or Resonance Spire without Royalty).</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>This Ekris has already absorbed the maximum echoes of Ekrian Secrets (5).</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>Requires an Ekrian Shard at the target or in the caster's inventory.</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>Ekrian Genesis</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} poured raw Aether into an Ekrian Shard and shaped a new Aetheric Crystalloid: {PAWN_labelShort}.</TM_AC_Genesis_LetterText>
 </LanguageData>

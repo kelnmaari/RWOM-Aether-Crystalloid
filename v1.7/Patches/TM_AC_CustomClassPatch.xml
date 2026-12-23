@@ -3,15 +3,15 @@
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/TorannMagic.TM_CustomClassDef[defName="TM_CustomClasses"]/customClasses</xpath>
     <value>
-      <!-- Racial advanced magic class granted automatically to TM_AC_Gene_AetherResonance carriers -->
+      <!-- Racial advanced magic class 1: Resonant (Crystalpath) -->
       <li>
         <classTrait>TM_AC_Resonant</classTrait>
         <traitDegree>0</traitDegree>
         <classHediff></classHediff>
         <showHediffOnGizmo>false</showHediffOnGizmo>
         <classTexturePath>brightMageMark</classTexturePath>
-        <classIconPath>PsiMark</classIconPath>
-        <classIconColor>(0.38, 0.78, 1.0)</classIconColor>
+        <classIconPath>TM_AC_Mark_Resonant</classIconPath>
+        <classIconColor>(0.36, 0.88, 1.0)</classIconColor>
         <tornScript></tornScript>
         <fullScript></fullScript>
         <classMageAbilities>
@@ -21,6 +21,92 @@
           <li>TM_AC_ConjureCrystal</li>
           <li>TM_AC_DetonateCrystal</li>
           <li>TM_AC_SummonThetaPrism</li>
+        </classMageAbilities>
+        <learnableSpells>
+        </learnableSpells>
+        <canLearnCantrips>true</canLearnCantrips>
+        <classFighterAbilities>
+        </classFighterAbilities>
+        <learnableSkills>
+        </learnableSkills>
+        <canLearnKnacks>false</canLearnKnacks>
+        <isMage>true</isMage>
+        <isFighter>false</isFighter>
+        <isNecromancer>false</isNecromancer>
+        <isUndead>false</isUndead>
+        <isAndroid>false</isAndroid>
+        <isAdvancedClass>true</isAdvancedClass>
+        <advancedClassOptions>
+          <requiresBaseClass>false</requiresBaseClass>
+          <canSpawnWithClass>false</canSpawnWithClass>
+          <removesRequiredTrait>false</removesRequiredTrait>
+          <requiredTraits></requiredTraits>
+          <disallowedTraits></disallowedTraits>
+        </advancedClassOptions>
+        <shouldShow>true</shouldShow>
+      </li>
+
+      <!-- Racial advanced magic class 2: Ekris (Ekrispath) -->
+      <li>
+        <classTrait>TM_AC_Ekris</classTrait>
+        <traitDegree>0</traitDegree>
+        <classHediff></classHediff>
+        <showHediffOnGizmo>false</showHediffOnGizmo>
+        <classTexturePath>brightMageMark</classTexturePath>
+        <classIconPath>TM_AC_Mark_Ekris</classIconPath>
+        <classIconColor>(0.84, 0.30, 0.96)</classIconColor>
+        <tornScript></tornScript>
+        <fullScript></fullScript>
+        <classMageAbilities>
+          <li>TM_AC_Sacrifice</li>
+          <li>TM_AC_EkrianCommune</li>
+          <li>TM_AC_Empower</li>
+          <li>TM_AC_Genesis</li>
+          <li>TM_AC_Devastate</li>
+          <li>TM_AC_Obliterate</li>
+        </classMageAbilities>
+        <learnableSpells>
+        </learnableSpells>
+        <canLearnCantrips>true</canLearnCantrips>
+        <classFighterAbilities>
+        </classFighterAbilities>
+        <learnableSkills>
+        </learnableSkills>
+        <canLearnKnacks>false</canLearnKnacks>
+        <isMage>true</isMage>
+        <isFighter>false</isFighter>
+        <isNecromancer>false</isNecromancer>
+        <isUndead>false</isUndead>
+        <isAndroid>false</isAndroid>
+        <isAdvancedClass>true</isAdvancedClass>
+        <advancedClassOptions>
+          <requiresBaseClass>false</requiresBaseClass>
+          <canSpawnWithClass>false</canSpawnWithClass>
+          <removesRequiredTrait>false</removesRequiredTrait>
+          <requiredTraits></requiredTraits>
+          <disallowedTraits></disallowedTraits>
+        </advancedClassOptions>
+        <shouldShow>true</shouldShow>
+      </li>
+
+      <!-- Racial advanced magic class 3: Biolith (Lithic healer & debuffer) -->
+      <li>
+        <classTrait>TM_AC_Biolith</classTrait>
+        <traitDegree>0</traitDegree>
+        <classHediff></classHediff>
+        <showHediffOnGizmo>false</showHediffOnGizmo>
+        <classTexturePath>brightMageMark</classTexturePath>
+        <classIconPath>TM_AC_Mark_Biolith</classIconPath>
+        <classIconColor>(0.24, 0.90, 0.64)</classIconColor>
+        <tornScript></tornScript>
+        <fullScript></fullScript>
+        <classMageAbilities>
+          <li>TM_AC_Exsanguinate</li>
+          <li>TM_AC_Tourniquet</li>
+          <li>TM_AC_Regeneration</li>
+          <li>TM_AC_RapidRefresh</li>
+          <li>TM_AC_Diminish</li>
+          <li>TM_AC_Wither</li>
         </classMageAbilities>
         <learnableSpells>
         </learnableSpells>

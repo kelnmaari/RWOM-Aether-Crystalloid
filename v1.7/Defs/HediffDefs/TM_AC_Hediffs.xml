@@ -416,4 +416,295 @@
     </comps>
   </HediffDef>
 
+  <!-- ==================== EKRIS (EKRISPATH) HEDIFFS ==================== -->
+
+  <HediffDef>
+    <defName>TM_AC_PsychicSecretsHD</defName>
+    <label>ekrian secrets</label>
+    <description>Permanent resonance echoes learned by communing with an Ekrian Monolith. Each stack deepens psychic power and consciousness at the cost of rising mental strain (capped at 5 stacks for balance).</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.84, 0.34, 0.96)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>1.0</minSeverity>
+    <maxSeverity>5.0</maxSeverity>
+    <stages>
+      <li>
+        <label>whisper I</label>
+        <minSeverity>1</minSeverity>
+        <statOffsets>
+          <PsychicSensitivity>0.06</PsychicSensitivity>
+          <MentalBreakThreshold>0.015</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <PsychicEntropyRecoveryRate MayRequire="Ludeon.RimWorld.Royalty">1.08</PsychicEntropyRecoveryRate>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>0.02</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>echo II</label>
+        <minSeverity>2</minSeverity>
+        <statOffsets>
+          <PsychicSensitivity>0.12</PsychicSensitivity>
+          <MentalBreakThreshold>0.03</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <PsychicEntropyRecoveryRate MayRequire="Ludeon.RimWorld.Royalty">1.16</PsychicEntropyRecoveryRate>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>0.04</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>resonance III</label>
+        <minSeverity>3</minSeverity>
+        <statOffsets>
+          <PsychicSensitivity>0.18</PsychicSensitivity>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <PsychicEntropyRecoveryRate MayRequire="Ludeon.RimWorld.Royalty">1.24</PsychicEntropyRecoveryRate>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>0.06</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>verity IV</label>
+        <minSeverity>4</minSeverity>
+        <statOffsets>
+          <PsychicSensitivity>0.24</PsychicSensitivity>
+          <MentalBreakThreshold>0.07</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <PsychicEntropyRecoveryRate MayRequire="Ludeon.RimWorld.Royalty">1.32</PsychicEntropyRecoveryRate>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>0.08</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>revelation V</label>
+        <minSeverity>5</minSeverity>
+        <statOffsets>
+          <PsychicSensitivity>0.30</PsychicSensitivity>
+          <MentalBreakThreshold>0.09</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <PsychicEntropyRecoveryRate MayRequire="Ludeon.RimWorld.Royalty">1.40</PsychicEntropyRecoveryRate>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>0.10</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_CommuneRecoilHD</defName>
+    <label>ekrian recoil</label>
+    <description>Lingering cognitive fatigue after opening a channel to an Ekrian Monolith. Replaces prolonged psychic coma so the caster remains mobile while recovering.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.78, 0.30, 0.62)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>12500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>0.06</MentalBreakThreshold>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.15</offset></li>
+          <li><capacity>Moving</capacity><offset>-0.15</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_EmpowerHD</defName>
+    <label>ekrian empowerment</label>
+    <description>Raw energy from a consumed Ekrian Shard courses through the caster, sharpening combat prowess, resilience, and work speed for an extended period.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.94, 0.32, 0.88)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>14000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painFactor>0.65</painFactor>
+        <naturalHealingFactor>1.35</naturalHealingFactor>
+        <statOffsets>
+          <MoveSpeed>0.45</MoveSpeed>
+          <WorkSpeedGlobal>0.20</WorkSpeedGlobal>
+          <PsychicSensitivity>0.20</PsychicSensitivity>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.86</IncomingDamageFactor>
+          <MeleeDamageFactor>1.20</MeleeDamageFactor>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>0.12</offset></li>
+          <li><capacity>Manipulation</capacity><offset>0.10</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ==================== BIOLITH HEDIFFS ==================== -->
+
+  <HediffDef>
+    <defName>TM_AC_ExsanguinateHD</defName>
+    <label>crystal exsanguination</label>
+    <description>Microscopic crystal shards lodged in open wounds force rapid blood loss across affected targets.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.92, 0.28, 0.38)</defaultLabelColor>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <totalBleedFactor>3.5</totalBleedFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_TourniquetHD</defName>
+    <label>crystalline tourniquet</label>
+    <description>A thin psychic-crystal constriction around injured limbs drastically slows bleeding at the cost of fine manipulation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.28, 0.90, 0.68)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>5500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <totalBleedFactor>0.15</totalBleedFactor>
+        <capMods>
+          <li><capacity>Manipulation</capacity><offset>-0.20</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_RegenerationHD</defName>
+    <label>lithic regeneration</label>
+    <description>Sustained Biolith resonance accelerates tissue repair, dampens bleeding and pain, and gradually mends permanent scars.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.24, 0.94, 0.62)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>18000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_HealPermanentWounds" />
+    </comps>
+    <stages>
+      <li>
+        <totalBleedFactor>0.25</totalBleedFactor>
+        <naturalHealingFactor>4.5</naturalHealingFactor>
+        <painFactor>0.80</painFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_RapidRefreshHD</defName>
+    <label>rapid refresh</label>
+    <description>A brief, intense surge of lithic ichor supercharges cellular regeneration during combat.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.40, 0.98, 0.78)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <totalBleedFactor>0.15</totalBleedFactor>
+        <naturalHealingFactor>10.0</naturalHealingFactor>
+        <painFactor>0.65</painFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_DiminishHD</defName>
+    <label>aetheric drain</label>
+    <description>A crushing aura siphons vitality and power from living creatures and mechanoids alike, slowing movement and exhausting reserves.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.28, 0.72, 0.66)</defaultLabelColor>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <hungerRateFactor>2.0</hungerRateFactor>
+        <restFallFactorOffset>1.5</restFallFactorOffset>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.20</offset></li>
+          <li><capacity>Manipulation</capacity><offset>-0.20</offset></li>
+          <li><capacity>Consciousness</capacity><offset>-0.12</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_WitherHD</defName>
+    <label>withering</label>
+    <description>Extreme biolithic stress collapses the target's vigor, capping mobility and manipulation while rapidly draining energy and hunger.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.50, 0.78, 0.36)</defaultLabelColor>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>4500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <hungerRateFactor>4.0</hungerRateFactor>
+        <restFallFactorOffset>2.5</restFallFactorOffset>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.50</setMax></li>
+          <li><capacity>Manipulation</capacity><setMax>0.50</setMax></li>
+          <li><capacity>Consciousness</capacity><offset>-0.25</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
 </Defs>

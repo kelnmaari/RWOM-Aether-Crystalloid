@@ -15,7 +15,7 @@
     </degreeDatas>
   </TraitDef>
 
-  <!-- Racial RWoM Advanced Magic Class Trait (granted automatically via TM_AC_Gene_AetherResonance) -->
+  <!-- Racial RWoM Advanced Magic Class 1: Resonant (Crystalpath) -->
   <TraitDef>
     <defName>TM_AC_Resonant</defName>
     <ignoreConfigErrors>true</ignoreConfigErrors>
@@ -23,7 +23,7 @@
     <degreeDatas>
       <li>
         <label>Resonant</label>
-        <description>{PAWN_nameDef}'s crystalline core channels ambient Aether directly through innate magic: firing prism shards, enveloping allies in crystal plating, infusing resonance, conjuring and detonating crystal nodes, and manifesting a temporary Theta Prism. Can coexist with a standard RWoM base class.</description>
+        <description>{PAWN_nameDef}'s crystalline core channels ambient Aether directly as a tactical controller: firing prism shards, enveloping allies in crystal plating, infusing resonance, conjuring and detonating crystal nodes, and manifesting a temporary Theta Prism. Can coexist with a standard RWoM base class.</description>
         <degree>0</degree>
         <statOffsets>
           <PsychicSensitivity>0.10</PsychicSensitivity>
@@ -35,6 +35,54 @@
         <mpRegenRate>0.15</mpRegenRate>
         <arcaneRes>0.20</arcaneRes>
         <arcaneDmg>0.10</arcaneDmg>
+      </li>
+    </modExtensions>
+  </TraitDef>
+
+  <!-- Racial RWoM Advanced Magic Class 2: Ekris (Ekrispath) -->
+  <TraitDef>
+    <defName>TM_AC_Ekris</defName>
+    <ignoreConfigErrors>true</ignoreConfigErrors>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>Ekris</label>
+        <description>{PAWN_nameDef} walks the austere Ekrian path: drawing shards from sacrifice, communing with Ekrian Monoliths for forbidden secrets, consuming shards for power or genesis, unleashing devastating psychic shockwaves, and unraveling targets with miniature singularities. Can coexist with a standard RWoM base class.</description>
+        <degree>0</degree>
+        <statOffsets>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+    <modExtensions>
+      <li Class="TorannMagic.TMDefs.DefModExtension_TraitEnchantments">
+        <mpRegenRate>0.12</mpRegenRate>
+        <arcaneRes>0.15</arcaneRes>
+        <arcaneDmg>0.18</arcaneDmg>
+      </li>
+    </modExtensions>
+  </TraitDef>
+
+  <!-- Racial RWoM Advanced Magic Class 3: Biolith (Lithic healer & debuffer) -->
+  <TraitDef>
+    <defName>TM_AC_Biolith</defName>
+    <ignoreConfigErrors>true</ignoreConfigErrors>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>Biolith</label>
+        <description>{PAWN_nameDef} shapes lithic ichor and microscopic crystal needles: inducing rapid hemorrhage, clamping bleeding wounds, accelerating regeneration and scar repair, refreshing vitality in combat, draining foes and mechanoids, and withering enemy bodies. Can coexist with a standard RWoM base class.</description>
+        <degree>0</degree>
+        <statOffsets>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+    <modExtensions>
+      <li Class="TorannMagic.TMDefs.DefModExtension_TraitEnchantments">
+        <mpRegenRate>0.15</mpRegenRate>
+        <arcaneRes>0.22</arcaneRes>
+        <arcaneDmg>0.08</arcaneDmg>
       </li>
     </modExtensions>
   </TraitDef>
