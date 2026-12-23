@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TraitDef>
+    <defName>TM_AC_Attunement</defName>
+    <commonality>0.04</commonality>
+    <degreeDatas>
+      <li>
+        <label>crystalline attunement</label>
+        <description>{PAWN_nameDef} carries trace organomineralized crystal sensitive to psychic and aetheric currents.</description>
+        <statOffsets>
+          <PsychicSensitivity>0.15</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <!-- Racial RWoM Advanced Magic Class Trait (granted automatically via TM_AC_Gene_AetherResonance) -->
+  <TraitDef>
+    <defName>TM_AC_Resonant</defName>
+    <ignoreConfigErrors>true</ignoreConfigErrors>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>Resonant</label>
+        <description>{PAWN_nameDef}'s crystalline core channels ambient Aether directly through innate magic: firing prism shards, enveloping allies in crystal plating, infusing resonance, conjuring and detonating crystal nodes, and manifesting a temporary Theta Prism. Can coexist with a standard RWoM base class.</description>
+        <degree>0</degree>
+        <statOffsets>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+    <modExtensions>
+      <li Class="TorannMagic.TMDefs.DefModExtension_TraitEnchantments">
+        <mpRegenRate>0.15</mpRegenRate>
+        <arcaneRes>0.20</arcaneRes>
+        <arcaneDmg>0.10</arcaneDmg>
+      </li>
+    </modExtensions>
+  </TraitDef>
+
+</Defs>

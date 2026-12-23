@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Optional Royalty meditation shrines & neuromutare implant -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_AnimusCrystal</defName>
+    <label>animus crystal</label>
+    <description>A tall resonant crystal spire acting as a powerful natural/artistic meditation focus for Crystalloids and psycasters.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/AnimusCrystal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2, 1.2)</drawSize>
+    </graphicData>
+    <size>(1, 1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.65</fillPercent>
+    <designationCategory>TM_RWoM</designationCategory>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Beauty>14</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <TM_AC_Crystal>60</TM_AC_Crystal>
+      <TM_AC_Crysteel>15</TM_AC_Crysteel>
+    </costList>
+    <comps>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes><li>Artistic</li><li>Natural</li></focusTypes>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(92, 232, 212, 0)</glowColor></li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_Reconfiguration</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_EkrianMonolith</defName>
+    <label>ekrian monolith</label>
+    <description>An imposing monolith forged from Ekrian Shards. Grants exceptional meditation focus and serves as the ceremonial anchor for aspiring Ascendants.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/EkrianMonolith</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2, 2.2)</drawSize>
+    </graphicData>
+    <size>(2, 2)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1.0</fillPercent>
+    <designationCategory>TM_RWoM</designationCategory>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>5500</WorkToBuild>
+      <Beauty>22</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <TM_AC_Crysteel>80</TM_AC_Crysteel>
+      <TM_AC_EkrianShard>2</TM_AC_EkrianShard>
+    </costList>
+    <comps>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes><li>Artistic</li><li>Natural</li></focusTypes>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(168, 72, 238, 0)</glowColor></li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_EkrianDesigns</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- Optional Royalty Ekrian hierarchy titles & construct squad permits -->
+  <RoyalTitlePermitDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_Permit_CallPrisms</defName>
+    <label>call prism squad</label>
+    <description>Call a group of 3 Prism constructs to aid you in battle.</description>
+    <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
+    <minTitle>TM_AC_CTier2</minTitle>
+    <faction>TM_AC_EkrianCollective</faction>
+    <royalAid>
+      <favorCost>2</favorCost>
+      <pawnKindDef>TM_AC_Prism</pawnKindDef>
+      <pawnCount>3</pawnCount>
+      <targetingRange>39.9</targetingRange>
+    </royalAid>
+    <cooldownDays>30</cooldownDays>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_Permit_CallGuardians</defName>
+    <label>call guardian squad</label>
+    <description>Call a group of 3 Guardian constructs to aid you in battle.</description>
+    <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
+    <minTitle>TM_AC_CTier3</minTitle>
+    <faction>TM_AC_EkrianCollective</faction>
+    <royalAid>
+      <favorCost>4</favorCost>
+      <pawnKindDef>TM_AC_Guardian</pawnKindDef>
+      <pawnCount>3</pawnCount>
+      <targetingRange>39.9</targetingRange>
+    </royalAid>
+    <cooldownDays>40</cooldownDays>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitleDef Abstract="True" Name="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <tags><li>TM_AC_CrystalTitle</li></tags>
+    <awardThought>GainedTitle</awardThought>
+    <lostThought>LostTitle</lostThought>
+    <awardWorkerClass>RoyalTitleAwardWorker_Instant</awardWorkerClass>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier1</defName>
+    <label>awisa</label>
+    <description>Lowest recognized citizen caste inside the Ekrian Collective.</description>
+    <seniority>0</seniority>
+    <favorCost>1</favorCost>
+    <commonality>1.2</commonality>
+    <changeHeirQuestPoints>1000</changeHeirQuestPoints>
+    <allowDignifiedMeditationFocus>false</allowDignifiedMeditationFocus>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier2</defName>
+    <label>akkumia</label>
+    <description>Average ranking citizen of the Ekrian Collective.</description>
+    <seniority>100</seniority>
+    <favorCost>6</favorCost>
+    <commonality>1.2</commonality>
+    <changeHeirQuestPoints>1000</changeHeirQuestPoints>
+    <allowDignifiedMeditationFocus>false</allowDignifiedMeditationFocus>
+    <permits><li>TM_AC_Permit_CallPrisms</li></permits>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier3</defName>
+    <label>dykumia</label>
+    <description>Privileged Collective citizen permitted to command auxiliary constructs.</description>
+    <seniority>200</seniority>
+    <favorCost>6</favorCost>
+    <commonality>0.8</commonality>
+    <minExpectation>Moderate</minExpectation>
+    <changeHeirQuestPoints>1200</changeHeirQuestPoints>
+    <recruitmentResistanceOffset>10</recruitmentResistanceOffset>
+    <canBeInherited>true</canBeInherited>
+    <allowDignifiedMeditationFocus>false</allowDignifiedMeditationFocus>
+    <permits><li>TradeSettlement</li><li>TradeCaravan</li><li>TM_AC_Permit_CallPrisms</li><li>TM_AC_Permit_CallGuardians</li></permits>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier4</defName>
+    <label>aklugan</label>
+    <description>Lowest caste of nobility enforcing Collective order.</description>
+    <seniority>300</seniority>
+    <favorCost>8</favorCost>
+    <commonality>0.6</commonality>
+    <minExpectation>High</minExpectation>
+    <changeHeirQuestPoints>1600</changeHeirQuestPoints>
+    <recruitmentResistanceOffset>35</recruitmentResistanceOffset>
+    <canBeInherited>true</canBeInherited>
+    <disabledWorkTags><li>ManualDumb</li></disabledWorkTags>
+    <permits><li>TradeSettlement</li><li>TradeCaravan</li><li>TM_AC_Permit_CallPrisms</li><li>TM_AC_Permit_CallGuardians</li></permits>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier5</defName>
+    <label>arkkian</label>
+    <description>Senior noble commander of Ekrian strike formations.</description>
+    <seniority>400</seniority>
+    <favorCost>10</favorCost>
+    <commonality>0.4</commonality>
+    <minExpectation>High</minExpectation>
+    <changeHeirQuestPoints>2000</changeHeirQuestPoints>
+    <recruitmentResistanceOffset>45</recruitmentResistanceOffset>
+    <canBeInherited>true</canBeInherited>
+    <disabledWorkTags><li>ManualDumb</li></disabledWorkTags>
+    <permits><li>TradeSettlement</li><li>TradeCaravan</li><li>TM_AC_Permit_CallPrisms</li><li>TM_AC_Permit_CallGuardians</li></permits>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier6</defName>
+    <label>dyarkkian</label>
+    <description>High magistrate overseeing monolith sectors and construct foundries.</description>
+    <seniority>500</seniority>
+    <favorCost>10</favorCost>
+    <commonality>0.2</commonality>
+    <minExpectation>SkyHigh</minExpectation>
+    <changeHeirQuestPoints>2600</changeHeirQuestPoints>
+    <recruitmentResistanceOffset>55</recruitmentResistanceOffset>
+    <canBeInherited>true</canBeInherited>
+    <disabledWorkTags><li>ManualDumb</li></disabledWorkTags>
+    <permits><li>TradeSettlement</li><li>TradeCaravan</li><li>TM_AC_Permit_CallPrisms</li><li>TM_AC_Permit_CallGuardians</li></permits>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier7</defName>
+    <label>ekarkkian</label>
+    <description>Supreme sovereign marshal leading an Ekrian Collective sector.</description>
+    <seniority>600</seniority>
+    <favorCost>12</favorCost>
+    <commonality>0.1</commonality>
+    <minExpectation>SkyHigh</minExpectation>
+    <changeHeirQuestPoints>3400</changeHeirQuestPoints>
+    <recruitmentResistanceOffset>70</recruitmentResistanceOffset>
+    <canBeInherited>true</canBeInherited>
+    <disabledWorkTags><li>ManualDumb</li></disabledWorkTags>
+    <permits><li>TradeSettlement</li><li>TradeCaravan</li><li>TM_AC_Permit_CallPrisms</li><li>TM_AC_Permit_CallGuardians</li></permits>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_AC_BaseCrystalTitle" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AC_CTier8</defName>
+    <label>ekris</label>
+    <description>Apex oligarch of the Ekrian Collective, rumored to touch the Aether directly.</description>
+    <seniority>700</seniority>
+    <favorCost>16</favorCost>
+    <commonality>0</commonality>
+    <minExpectation>SkyHigh</minExpectation>
+    <changeHeirQuestPoints>4200</changeHeirQuestPoints>
+    <recruitmentResistanceOffset>90</recruitmentResistanceOffset>
+    <canBeInherited>true</canBeInherited>
+    <disabledWorkTags><li>ManualDumb</li></disabledWorkTags>
+    <permits><li>TradeSettlement</li><li>TradeCaravan</li><li>TM_AC_Permit_CallPrisms</li><li>TM_AC_Permit_CallGuardians</li></permits>
+  </RoyalTitleDef>
+
+</Defs>

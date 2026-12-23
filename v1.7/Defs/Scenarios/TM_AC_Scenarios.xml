@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>TM_AC_Disconnected</defName>
+    <label>Disconnected (Aetheric Crystalloid)</label>
+    <description>Four Aetheric Crystalloids who slipped free from the Ekrian Collective aboard an escape pod. Cut off from the Collective's monoliths, they must survive by attuning directly to this world's living Aether currents.</description>
+    <scenario>
+      <summary>Four escaped Aetheric Crystalloids starting with resonant crystal supplies, basic Aether research, a psicharge rifle, and two anima cultivators.</summary>
+      <playerFaction>
+        <def>PlayerFaction</def>
+        <factionDef>PlayerColony</factionDef>
+      </playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
+          <def>ConfigurePawnsXenotypes</def>
+          <pawnChoiceCount>6</pawnChoiceCount>
+          <customSummary>Start with three Aetheric Crystalloids and one Aetheric Biolithic.</customSummary>
+          <xenotypeCounts>
+            <li>
+              <xenotype>TM_AC_Crystalloid</xenotype>
+              <count>3</count>
+              <description>aetheric crystalloid</description>
+            </li>
+            <li>
+              <xenotype>TM_AC_Biolithic</xenotype>
+              <count>1</count>
+              <description>aetheric biolithic</description>
+            </li>
+          </xenotypeCounts>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <visible>false</visible>
+          <project>TM_AC_Research_Reconfiguration</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <visible>false</visible>
+          <project>TM_AC_Research_ResonanceTapping</project>
+        </li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod">
+          <def>PlayerPawnsArriveMethod</def>
+          <method>DropPods</method>
+          <visible>false</visible>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MealSurvivalPack</thingDef>
+          <count>30</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineIndustrial</thingDef>
+          <count>20</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>TM_AC_PsichargeRifle</thingDef>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>TM_AC_AnimaCultivator</thingDef>
+          <count>2</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>Steel</thingDef>
+          <count>400</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>TM_AC_Crystal</thingDef>
+          <count>400</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>TM_AC_Crysteel</thingDef>
+          <count>200</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>WoodLog</thingDef>
+          <count>120</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsAnywhere">
+          <def>ScatterThingsAnywhere</def>
+          <thingDef>ShipChunk</thingDef>
+          <count>3</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsAnywhere">
+          <def>ScatterThingsAnywhere</def>
+          <thingDef>Steel</thingDef>
+          <count>130</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsAnywhere">
+          <def>ScatterThingsAnywhere</def>
+          <thingDef>TM_AC_Crystal</thingDef>
+          <count>310</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsAnywhere">
+          <def>ScatterThingsAnywhere</def>
+          <thingDef>MealSurvivalPack</thingDef>
+          <count>7</count>
+        </li>
+        <li Class="ScenPart_GameStartDialog">
+          <def>GameStartDialog</def>
+          <text>The Collective told you what to think, feel, and channel. The four of you chose autonomy and slipped away in an emergency pod toward a wild Rimworld.\n\nWithout Collective monoliths, your crystalline bodies now drink straight from the planet's living Aether currents. Follow the flow, guard your prisms, and survive.</text>
+          <closeSound>GameStartSting</closeSound>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

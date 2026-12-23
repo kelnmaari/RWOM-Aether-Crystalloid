@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Construct stasis & Aether aspect infusion hediffs -->
+  <HediffDef>
+    <defName>TM_AC_ConstructStasisHD</defName>
+    <label>aether stasis</label>
+    <description>This construct's hub has lost Aether pressure. Rather than collapsing, the construct enters low-power stasis until flow is restored.</description>
+    <defaultLabelColor>(0.65, 0.72, 0.85)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.25</setMax></li>
+          <li><capacity>Manipulation</capacity><setMax>0.35</setMax></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_AspectAnimaHD</defName>
+    <label>anima-infused shell</label>
+    <description>Forged from Anima Grace flow. Gradually repairs crystalline fractures.</description>
+    <defaultLabelColor>(0.38, 0.96, 0.86)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <naturalHealingFactor>2.0</naturalHealingFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_AspectWildHD</defName>
+    <label>wild-surged core</label>
+    <description>Charged by Wild Surge Aether. Moves and strikes faster at the cost of stability.</description>
+    <defaultLabelColor>(0.84, 0.42, 1.0)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.45</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.20</MeleeDamageFactor>
+          <IncomingDamageFactor>1.08</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_AspectNecroticHD</defName>
+    <label>necrotic-etched lattice</label>
+    <description>Touched by Necrotic Miasma. Harder to shatter but slightly sluggish.</description>
+    <defaultLabelColor>(0.28, 0.86, 0.52)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.25</MoveSpeed>
+          <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AC_AspectVoidHD</defName>
+    <label>void-phased prism</label>
+    <description>Tuned to Void Haze. Shifts slightly out of phase, evading hits and striking harder in close combat.</description>
+    <defaultLabelColor>(0.90, 0.24, 0.44)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>10</MeleeDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.15</MeleeDamageFactor>
+          <IncomingDamageFactor>0.90</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

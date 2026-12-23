@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RulePackDef>
+    <defName>TM_AC_NamerSettlementCollective</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[prefix][suffix]</li>
+        <li>prefix->Ekri</li>
+        <li>prefix->Pris</li>
+        <li>prefix->Crys</li>
+        <li>prefix->Valk</li>
+        <li>prefix->Aeth</li>
+        <li>prefix->Sili</li>
+        <li>suffix->on</li>
+        <li>suffix->ara</li>
+        <li>suffix->ith</li>
+        <li>suffix->spire</li>
+        <li>suffix->shard</li>
+        <li>suffix->vault</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <ThingSetMakerDef>
+    <defName>TM_AC_CollectiveRaidLootMaker</defName>
+    <root Class="ThingSetMaker_MarketValue">
+      <fixedParams>
+        <filter>
+          <thingDefs>
+            <li>TM_AC_Crysteel</li>
+            <li>TM_AC_Crystal</li>
+            <li>TM_AC_EkrianShard</li>
+          </thingDefs>
+        </filter>
+      </fixedParams>
+    </root>
+  </ThingSetMakerDef>
+
+  <FactionDef ParentName="FactionBase">
+    <defName>TM_AC_EkrianCollective</defName>
+    <label>ekrian collective</label>
+    <description>A totalitarian oligarchy of Aetheric Crystalloids ruled by the Ekris nobles. The Collective fields crystalline soldiers alongside autonomous constructs and seeks to harvest living Aether currents across the rim.</description>
+    <pawnSingular>loyalist</pawnSingular>
+    <pawnsPlural>loyalists</pawnsPlural>
+    <listOrderPriority>120</listOrderPriority>
+    <settlementGenerationWeight>0.45</settlementGenerationWeight>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxCountAtGameStart>1</maxCountAtGameStart>
+    <fixedName>Ekrian Collective</fixedName>
+    <factionIconPath>World/WorldObjects/Expanding/TM_AC_Collective</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <settlementNameMaker>TM_AC_NamerSettlementCollective</settlementNameMaker>
+    <colorSpectrum><li>(0.47, 0.14, 1.00)</li></colorSpectrum>
+    <humanlikeFaction>true</humanlikeFaction>
+    <autoFlee>true</autoFlee>
+    <canUseAvoidGrid>true</canUseAvoidGrid>
+    <techLevel>Ultra</techLevel>
+    <backstoryCategories>
+      <li>Civil</li>
+      <li>Outlander</li>
+    </backstoryCategories>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0, 60)</li>
+        <li>(100, 110)</li>
+        <li>(700, 200)</li>
+        <li>(1500, 320)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>ekarkkian</leaderTitle>
+    <leaderForceGenerateNewPawn>true</leaderForceGenerateNewPawn>
+    <permanentEnemy>true</permanentEnemy>
+    <hostileToFactionlessHumanlikes>true</hostileToFactionlessHumanlikes>
+    <raidLootMaker>TM_AC_CollectiveRaidLootMaker</raidLootMaker>
+    <raidCommonalityFromPointsCurve>
+      <points>
+        <li>(35, 0)</li>
+        <li>(750, 0.85)</li>
+        <li>(2800, 1.35)</li>
+      </points>
+    </raidCommonalityFromPointsCurve>
+    <raidLootValueFromPointsCurve>
+      <points>
+        <li>(35, 25)</li>
+        <li>(1000, 500)</li>
+        <li>(2500, 900)</li>
+      </points>
+    </raidLootValueFromPointsCurve>
+    <fixedLeaderKinds><li>TM_AC_Ekarkkian</li></fixedLeaderKinds>
+    <royalFavorLabel MayRequire="Ludeon.RimWorld.Royalty">influence</royalFavorLabel>
+    <royalFavorIconPath MayRequire="Ludeon.RimWorld.Royalty">UI/Icons/RoyalFavor</royalFavorIconPath>
+    <royalTitleTags MayRequire="Ludeon.RimWorld.Royalty">
+      <li>TM_AC_CrystalTitle</li>
+    </royalTitleTags>
+    <royalTitleInheritanceWorkerClass MayRequire="Ludeon.RimWorld.Royalty">RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations MayRequire="Ludeon.RimWorld.Royalty">
+      <li>Child</li>
+    </royalTitleInheritanceRelations>
+    <xenotypeSet>
+      <xenotypeChances>
+        <TM_AC_Crystalloid>0.90</TM_AC_Crystalloid>
+        <TM_AC_Biolithic>0.10</TM_AC_Biolithic>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers>
+      <li>
+        <!-- General mix with constructs and elites -->
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <TM_AC_Prism>12</TM_AC_Prism>
+          <TM_AC_Guardian>6.5</TM_AC_Guardian>
+          <TM_AC_GuardianHeavy>2.5</TM_AC_GuardianHeavy>
+          <TM_AC_Specter>2</TM_AC_Specter>
+          <TM_AC_Recruit>10</TM_AC_Recruit>
+          <TM_AC_Trooper>6</TM_AC_Trooper>
+          <TM_AC_Gunner>5</TM_AC_Gunner>
+          <TM_AC_Phalanx>5</TM_AC_Phalanx>
+          <TM_AC_Specialist>2</TM_AC_Specialist>
+          <TM_AC_Colossus>0.2</TM_AC_Colossus>
+          <TM_AC_Archon>0.1</TM_AC_Archon>
+        </options>
+      </li>
+      <li>
+        <!-- Constructs only -->
+        <kindDef>Combat</kindDef>
+        <commonality>60</commonality>
+        <options>
+          <TM_AC_Prism>14</TM_AC_Prism>
+          <TM_AC_Guardian>6.5</TM_AC_Guardian>
+          <TM_AC_GuardianHeavy>2.5</TM_AC_GuardianHeavy>
+          <TM_AC_Specter>2.5</TM_AC_Specter>
+        </options>
+      </li>
+      <li>
+        <!-- Humanlikes only -->
+        <kindDef>Combat</kindDef>
+        <commonality>60</commonality>
+        <options>
+          <TM_AC_Recruit>10</TM_AC_Recruit>
+          <TM_AC_Trooper>6</TM_AC_Trooper>
+          <TM_AC_Gunner>5</TM_AC_Gunner>
+          <TM_AC_Phalanx>5</TM_AC_Phalanx>
+          <TM_AC_Specialist>2</TM_AC_Specialist>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <TM_AC_Prism>8</TM_AC_Prism>
+          <TM_AC_Guardian>8</TM_AC_Guardian>
+          <TM_AC_GuardianHeavy>5</TM_AC_GuardianHeavy>
+          <TM_AC_Specter>2</TM_AC_Specter>
+          <TM_AC_Recruit>4</TM_AC_Recruit>
+          <TM_AC_Trooper>4</TM_AC_Trooper>
+          <TM_AC_Gunner>4</TM_AC_Gunner>
+          <TM_AC_Phalanx>4</TM_AC_Phalanx>
+          <TM_AC_Specialist>10</TM_AC_Specialist>
+          <TM_AC_Colossus>4</TM_AC_Colossus>
+          <TM_AC_Archon>0.5</TM_AC_Archon>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>-42~48</allowedArrivalTemperatureRange>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>84</configurationListOrderPriority>
+  </FactionDef>
+
+</Defs>

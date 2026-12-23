@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <XenotypeDef>
+    <defName>TM_AC_Crystalloid</defName>
+    <label>aetheric crystalloid</label>
+    <description>A silica-infused xenohuman lineage whose crystalline biology resonates natively with living Aether flows. Inheriting archite matrices rather than ordinary flesh, every Aetheric Crystalloid carries the Resonant racial magic class by default and resists bloodfeeding. Inspired by AtomicRavioli's Crystalloid.</description>
+    <descriptionShort>Crystalline xenohumans attuned to Aether currents with the Resonant racial magic class and silica archogenes.</descriptionShort>
+    <iconPath>UI/Icons/Xenotypes/Starjack</iconPath>
+    <displayPriority>-780</displayPriority>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Skin_Purple</li>
+      <li>TM_AC_Gene_HairCrystallinePurple</li>
+      <li>TM_AC_Gene_HairCrystallineBlue</li>
+      <li>TM_AC_Gene_HairAetherCyan</li>
+      <li>Hair_Grayless</li>
+      <li>Body_Thin</li>
+      <li>Body_Standard</li>
+      <li>TM_AC_Gene_Attunement</li>
+      <li>TM_AC_Gene_SilicaMatrix</li>
+      <li>TM_AC_Gene_AetherResonance</li>
+      <li>TM_AC_Gene_LithicBlood</li>
+      <li>TM_AC_Gene_AetherAscensionSeed</li>
+    </genes>
+  </XenotypeDef>
+
+  <XenotypeDef>
+    <defName>TM_AC_Biolithic</defName>
+    <label>aetheric biolithic</label>
+    <description>Semi-lithic descendants carrying diluted Crystalloid heritage. While lacking the full silica matrix and lithic ichor of pure Crystalloids, Biolithics retain crystalline hair hues, psychic attunement, and the Resonant spark.</description>
+    <descriptionShort>Semi-lithic hybrids with crystalline hair hues, attunement, and Aether Resonance.</descriptionShort>
+    <iconPath>UI/Icons/Xenotypes/Genie</iconPath>
+    <displayPriority>-781</displayPriority>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>TM_AC_Gene_HairCrystallinePurple</li>
+      <li>TM_AC_Gene_HairCrystallineBlue</li>
+      <li>Hair_Grayless</li>
+      <li>Body_Thin</li>
+      <li>Body_Standard</li>
+      <li>TM_AC_Gene_Attunement</li>
+      <li>TM_AC_Gene_AetherResonance</li>
+    </genes>
+  </XenotypeDef>
+
+  <XenotypeDef>
+    <defName>TM_AC_Valkyrie</defName>
+    <label>crystal valkyrie</label>
+    <description>An aggressive, combat-oriented Crystalloid variant traditionally hunted by the Ekrian Collective. Valkyries pair crystalline resilience and Aether Resonance with prism shard grafts that harden their strikes and let them digest raw meat without illness.</description>
+    <descriptionShort>Fierce crystalline warriors with shard-grafted strength, raw-meat tolerance, and Aether Resonance.</descriptionShort>
+    <iconPath>UI/Icons/Xenotypes/Hussar</iconPath>
+    <displayPriority>-782</displayPriority>
+    <inheritable>true</inheritable>
+    <combatPowerFactor>1.25</combatPowerFactor>
+    <genes>
+      <li>Skin_Purple</li>
+      <li>TM_AC_Gene_HairCrystallinePurple</li>
+      <li>TM_AC_Gene_HairAetherCyan</li>
+      <li>Hair_Grayless</li>
+      <li>Body_Standard</li>
+      <li>TM_AC_Gene_Attunement</li>
+      <li>TM_AC_Gene_SilicaMatrix</li>
+      <li>TM_AC_Gene_AetherResonance</li>
+      <li>TM_AC_Gene_LithicBlood</li>
+      <li>TM_AC_Gene_PrismShardGraft</li>
+    </genes>
+  </XenotypeDef>
+
+</Defs>

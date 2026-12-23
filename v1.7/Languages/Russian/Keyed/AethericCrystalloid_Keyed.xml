@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} имеет кремниевую матрицу вместо крови — питаться гемогеном невозможно.</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>Эфирный резонанс (плотность {0}%)</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>Преобладающий поток: {0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>Чистая мана — ровный приток маны и повышенная концентрация сознания.</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>Благодать Анимы — ускоренная регенерация литического ихора и спокойный разум.</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>Дикий всплеск — усиленная мощь заклинаний, повышенное давление перегрузки.</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>Некротическая миазма — тяжела для живых, резонирует с тёмной/экрианской силой.</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>Мгла Пустоты — давление на рассудок, но ускоряет рост Эфирного Вознесения.</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>Мёртвая зона эфира — литический ихор восстанавливается медленнее.</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>Запас порога перегрузки: +80% (предел: {0}%)</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>Невозможно призвать кристальный узел в этой клетке.</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>Достигнут лимит Тета-Призм (макс. {0} активных).</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>Поток Эфира отключён (нейтральный режим).</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>Эфир: {0} / {1} ({2})</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>Нет давления — Эфир: {0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>Требуется загрузить минимум {0} резонансного кристалла.</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>Следующая партия ({0}) через: {1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>Плотность эфира: {0}%</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>Показания эфира: {0}% — {1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>Привязанных конструктов: {0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>Следующий рост кристалла через: {0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>Инкубация Анима-Призмы: {0}%</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>Из инкубатора появилась мирная Анима-Призма!</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>Искажённый эфир повредил инкубатор — появилась враждебная Призма!</TM_AC_Incubator_Corrupted>
+</LanguageData>

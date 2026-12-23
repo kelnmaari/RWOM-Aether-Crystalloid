@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Psi-Shield Belt (recharges faster in dense ambient Aether) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>TM_AC_ShieldBelt</defName>
+    <label>psi-shield belt</label>
+    <description>Crystalline projectile-repulsion field belt. Recharges up to +65% faster when bathed in dense ambient Aether flows.</description>
+    <thingClass>Apparel</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AethericCrystalloid/ShieldBelt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <techLevel>Spacer</techLevel>
+    <statBases>
+      <Mass>2.6</Mass>
+      <WorkToMake>16000</WorkToMake>
+      <Flammability>0.1</Flammability>
+      <EnergyShieldRechargeRate>0.16</EnergyShieldRechargeRate>
+      <EnergyShieldEnergyMax>1.45</EnergyShieldEnergyMax>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <costList>
+      <TM_AC_Crysteel>40</TM_AC_Crysteel>
+      <TM_AC_Crystalsilk>20</TM_AC_Crystalsilk>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedBelt</unfinishedThingDef>
+      <researchPrerequisite>TM_AC_Research_EkrianDesigns</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <skillRequirements><Crafting>7</Crafting></skillRequirements>
+      <recipeUsers><li>FabricationBench</li></recipeUsers>
+    </recipeMaker>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+      <tags><li>BeltDefense</li><li>TM_AC_Apparel</li></tags>
+    </apparel>
+    <comps>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPsiShield">
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+        <maxAetherRechargeBonus>0.65</maxAetherRechargeBonus>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- Crystalloid Jumpsuit -->
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>TM_AC_Jumpsuit</defName>
+    <label>crystalloid jumpsuit</label>
+    <description>Form-fitting underlayer tailored for crystalline weaves such as Crystalsilk. Lightweight and resilient.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(132, 118, 212)</color>
+    </graphicData>
+    <costStuffCount>60</costStuffCount>
+    <stuffCategories><li>Fabric</li></stuffCategories>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToMake>4500</WorkToMake>
+      <Mass>0.4</Mass>
+      <StuffEffectMultiplierArmor>0.38</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.65</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.65</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Shoulders</li><li>Arms</li><li>Legs</li></bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</wornGraphicPath>
+      <layers><li>OnSkin</li></layers>
+      <tags><li>TM_AC_Apparel</li></tags>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>TM_AC_Research_Weaving</researchPrerequisite>
+      <skillRequirements><Crafting>4</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- Armored Mantle -->
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>TM_AC_ArmorMantle</defName>
+    <label>crystalline mantle</label>
+    <description>Faceted outer mantle reinforced with Crysteel or metallic plates. Signature attire of Ekrian troops.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AethericCrystalloid/ArmorMantle/ArmorMantle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <costStuffCount>75</costStuffCount>
+    <stuffCategories><li>TM_AC_Crystalline</li><li>Metallic</li></stuffCategories>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToMake>14000</WorkToMake>
+      <Mass>3.5</Mass>
+      <StuffEffectMultiplierArmor>0.78</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.45</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.35</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>3.0</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li></bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AethericCrystalloid/ArmorMantle/ArmorMantle</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <layers><li>Shell</li></layers>
+      <tags><li>TM_AC_Armor</li></tags>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>TM_AC_Research_Reconfiguration</researchPrerequisite>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

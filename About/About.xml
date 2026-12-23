@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aetheric Crystalloid</name>
+  <author>HUGINN (inspired by Crystalloid by AtomicRavioli)</author>
+  <packageId>huginn.rwom.aethericcrystalloid</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.0.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+  </loadAfter>
+  <description>[b][WIP] WORK IN PROGRESS — Playable RimWorld 1.7 Build[/b]
+This addon is actively being polished (further balance tuning, additional localizations, and visual refinements are planned). Please back up saves before adding to an ongoing colony.
+
+[h1]RWoM: Aetheric Crystalloid[/h1]
+An independent spiritual successor and complete reimplementation inspired by [b]Crystalloid[/b] (Steam Workshop ID: 1571323744) by [b]AtomicRavioli[/b], reimagined from the ground up for [b]RimWorld 1.7[/b], [b]Biotech[/b], and [b]A RimWorld of Magic: Aetheric[/b].
+
+[h2]Key Features[/h2]
+[list]
+[*][b]Biotech-native, zero HAR required[/b]: Aetheric Crystalloid, Biolithic, and Crystal Valkyrie xenotypes built with inheritable genes and 5 unique Archite archogenes.
+[*][b]Deep AetherFlow symbiosis[/b]: Replaces the old standalone psionic grid with direct integration into RWoM's living Aether fluid simulation (Pure Mana, Anima Grace, Wild Surge, Necrotic Miasma, Void Haze).
+[*][b]Racial RWoM class — Resonant[/b]: Every pawn with Aether Resonance naturally receives the Resonant advanced magic class (supports both Classic and Beta Class Progression) with 6 guaranteed innate abilities: Shatter Shard, Envelop, Aether Infusion, Conjure Crystal, Detonate Crystal, and Summon Theta Prism.
+[*][b]Aether-powered crystal industry[/b]: Crysteel, Crystalsilk, Ekrian Shards, Mineable Crystal, 10-tech research tree, IAetherPipeConsumer refineries/synthesis tubes, Resonance Generator/Spire, Resonance Lens, and Panel Wall.
+[*][b]Constructs &amp; Anima Prism ecology[/b]: All 7 constructs plus Theta Prism, rewritten Construct Hub &amp; Preserver Station with stasis-on-low-pressure and fluid aspect infusions, and dual Anima Prism cultivation paths (classic cultivator + peaceful Anima Incubator).
+[*][b]Custom arsenal &amp; Ekrian Collective[/b]: 10 custom-drawn Shard, Psicharge, and Ekrian weapons, 512px fitted Armored Mantle (all 5 body types), Aether-recharging Psi-Shield Belt, hostile Ekrian Collective faction, and Collective Siege Hub crash incident leaking Void Haze into AetherFlow.
+[*][b]Optional DLC support[/b]: Royalty Animus Crystal &amp; Ekrian Monolith meditation shrines.
+[/list]
+
+[i]Inspiration credit: AtomicRavioli's Crystalloid (https://steamcommunity.com/sharedfiles/filedetails/?id=1571323744). All code, artwork, and Aether-integrated design in this addon are an independent reimplementation.[/i]</description>
+</ModMetaData>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Outlander normal, peace, caravan guards, settlement -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[1]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[1]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidRefugee>2</TM_AC_CrystalloidRefugee>
+        <TM_AC_CrystalloidMercenary>2</TM_AC_CrystalloidMercenary>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[2]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[2]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidRefugee>2</TM_AC_CrystalloidRefugee>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[3]/guards</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[3]/guards</xpath>
+      <value>
+        <TM_AC_CrystalloidRefugee>2</TM_AC_CrystalloidRefugee>
+        <TM_AC_CrystalloidMercenary>2</TM_AC_CrystalloidMercenary>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[4]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[@Name="OutlanderFactionBase"]/pawnGroupMakers/li[4]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidRefugee>2</TM_AC_CrystalloidRefugee>
+        <TM_AC_CrystalloidMercenary>2</TM_AC_CrystalloidMercenary>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Pirate normal, melee, ranged, special, sniper, settlement -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[1]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[1]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidRefugee>2</TM_AC_CrystalloidRefugee>
+        <TM_AC_CrystalloidMercenary>3</TM_AC_CrystalloidMercenary>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[2]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[2]/options</xpath>
+      <value>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[3]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[3]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidMercenary>3</TM_AC_CrystalloidMercenary>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[4]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[4]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidMercenary>3</TM_AC_CrystalloidMercenary>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[7]/options</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[defName="Pirate"]/pawnGroupMakers/li[7]/options</xpath>
+      <value>
+        <TM_AC_CrystalloidRefugee>2</TM_AC_CrystalloidRefugee>
+        <TM_AC_CrystalloidMercenary>3</TM_AC_CrystalloidMercenary>
+        <TM_AC_ValkyrieRefugee>1</TM_AC_ValkyrieRefugee>
+      </value>
+    </match>
+  </Operation>
+</Patch>

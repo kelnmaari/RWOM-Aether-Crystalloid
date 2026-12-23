@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== PROJECTILES ==================== -->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>TM_AC_Proj_Shard</defName>
+    <label>crystal shard</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(142, 128, 255)</color></graphicData>
+    <projectile><damageDef>TM_AC_Shard</damageDef><damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.12</armorPenetrationBase><speed>68</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>TM_AC_Proj_ShardHeavy</defName>
+    <label>heavy shard</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Big</texPath><graphicClass>Graphic_Single</graphicClass><color>(142, 128, 255)</color></graphicData>
+    <projectile><damageDef>TM_AC_Shard</damageDef><damageAmountBase>19</damageAmountBase><armorPenetrationBase>0.22</armorPenetrationBase><speed>72</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>TM_AC_Proj_PsiBeam</defName>
+    <label>psicharge beam</label>
+    <graphicData><texPath>Things/Projectile/Charge_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(92, 208, 255)</color></graphicData>
+    <projectile><damageDef>TM_AC_PsiBeam</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.42</armorPenetrationBase><speed>90</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>TM_AC_Proj_PsiBeamHeavy</defName>
+    <label>heavy psicharge beam</label>
+    <graphicData><texPath>Things/Projectile/ChargeLanceShot</texPath><graphicClass>Graphic_Single</graphicClass><color>(132, 168, 255)</color></graphicData>
+    <projectile><damageDef>TM_AC_PsiBeam</damageDef><damageAmountBase>28</damageAmountBase><armorPenetrationBase>0.58</armorPenetrationBase><speed>115</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>TM_AC_Proj_Colossus</defName>
+    <label>aetheric barrage</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData><texPath>Things/Projectile/LauncherShot</texPath><graphicClass>Graphic_Single</graphicClass><color>(192, 82, 255)</color></graphicData>
+    <projectile>
+      <damageDef>TM_AC_PsiBlast</damageDef>
+      <damageAmountBase>34</damageAmountBase>
+      <explosionRadius>2.9</explosionRadius>
+      <speed>36</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- ==================== SHARD LINE ==================== -->
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_ShardPistol</defName>
+    <label>shard pistol</label>
+    <description>Compact sidearm propelling razor slivers of resonant crystal. Tears through unarmored foes.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/ShardPistol</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>6500</WorkToMake><Mass>1.2</Mass><AccuracyTouch>0.82</AccuracyTouch><AccuracyShort>0.74</AccuracyShort><AccuracyMedium>0.50</AccuracyMedium><AccuracyLong>0.30</AccuracyLong><RangedWeapon_Cooldown>0.95</RangedWeapon_Cooldown></statBases>
+    <costList><Steel>25</Steel><TM_AC_Crystal>25</TM_AC_Crystal><ComponentIndustrial>1</ComponentIndustrial></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_ShardWeaponry</researchPrerequisite><skillRequirements><Crafting>4</Crafting></skillRequirements></recipeMaker>
+    <weaponTags><li>TM_AC_ShardGun</li><li>SimpleGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_Shard</defaultProjectile><warmupTime>0.3</warmupTime><range>22</range><burstShotCount>2</burstShotCount><ticksBetweenBurstShots>8</ticksBetweenBurstShots><soundCast>Shot_Autopistol</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_ShardRifle</defName>
+    <label>shard rifle</label>
+    <description>Reliable crystal-shard repeater firing rapid three-round bursts.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/ShardRifle</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>18000</WorkToMake><Mass>3.1</Mass><AccuracyTouch>0.65</AccuracyTouch><AccuracyShort>0.76</AccuracyShort><AccuracyMedium>0.68</AccuracyMedium><AccuracyLong>0.54</AccuracyLong><RangedWeapon_Cooldown>1.45</RangedWeapon_Cooldown></statBases>
+    <costList><Steel>40</Steel><TM_AC_Crystal>50</TM_AC_Crystal><ComponentIndustrial>3</ComponentIndustrial></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_ShardWeaponry</researchPrerequisite><skillRequirements><Crafting>6</Crafting></skillRequirements></recipeMaker>
+    <weaponTags><li>TM_AC_ShardGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_Shard</defaultProjectile><warmupTime>0.85</warmupTime><range>30</range><burstShotCount>4</burstShotCount><ticksBetweenBurstShots>7</ticksBetweenBurstShots><soundCast>Shot_AssaultRifle</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_ShardScatterer</defName>
+    <label>shard scatterer</label>
+    <description>Close-quarters shard projector blanketing targets in crystalline shrapnel.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/ShardScatterer</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>17500</WorkToMake><Mass>3.4</Mass><AccuracyTouch>0.84</AccuracyTouch><AccuracyShort>0.68</AccuracyShort><AccuracyMedium>0.40</AccuracyMedium><AccuracyLong>0.20</AccuracyLong><RangedWeapon_Cooldown>1.35</RangedWeapon_Cooldown></statBases>
+    <costList><Steel>45</Steel><TM_AC_Crystal>45</TM_AC_Crystal><ComponentIndustrial>3</ComponentIndustrial></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_ShardWeaponry</researchPrerequisite><skillRequirements><Crafting>6</Crafting></skillRequirements></recipeMaker>
+    <weaponTags><li>TM_AC_ShardGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_Shard</defaultProjectile><warmupTime>0.75</warmupTime><range>15</range><burstShotCount>6</burstShotCount><ticksBetweenBurstShots>5</ticksBetweenBurstShots><soundCast>Shot_Shotgun</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_ShardCaster</defName>
+    <label>shard caster</label>
+    <description>Heavy shard marksman rifle launching dense piercing crystal spikes.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/ShardCaster</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>19500</WorkToMake><Mass>3.6</Mass><AccuracyTouch>0.55</AccuracyTouch><AccuracyShort>0.75</AccuracyShort><AccuracyMedium>0.85</AccuracyMedium><AccuracyLong>0.78</AccuracyLong><RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown></statBases>
+    <costList><Steel>40</Steel><TM_AC_Crysteel>25</TM_AC_Crysteel><ComponentIndustrial>3</ComponentIndustrial></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_ShardWeaponry</researchPrerequisite><skillRequirements><Crafting>6</Crafting></skillRequirements></recipeMaker>
+    <weaponTags><li>TM_AC_ShardGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_ShardHeavy</defaultProjectile><warmupTime>1.3</warmupTime><range>36</range><soundCast>Shot_BoltActionRifle</soundCast></li></verbs>
+  </ThingDef>
+
+  <!-- ==================== PSICHARGE / AETHER-BEAM LINE ==================== -->
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_PsichargeRifle</defName>
+    <label>psicharge rifle</label>
+    <description>Standard Ekrian energy rifle firing armor-sundering resonant beams.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/PsichargeRifle</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>28000</WorkToMake><Mass>3.8</Mass><AccuracyTouch>0.62</AccuracyTouch><AccuracyShort>0.74</AccuracyShort><AccuracyMedium>0.72</AccuracyMedium><AccuracyLong>0.60</AccuracyLong><RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown></statBases>
+    <costList><TM_AC_Crysteel>45</TM_AC_Crysteel><Plasteel>30</Plasteel><ComponentSpacer>1</ComponentSpacer></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_AetherBeam</researchPrerequisite><skillRequirements><Crafting>7</Crafting></skillRequirements><recipeUsers><li>FabricationBench</li></recipeUsers></recipeMaker>
+    <weaponTags><li>TM_AC_BeamGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeam</defaultProjectile><warmupTime>0.9</warmupTime><range>29</range><burstShotCount>3</burstShotCount><ticksBetweenBurstShots>9</ticksBetweenBurstShots><soundCast>Shot_ChargeRifle</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_PsichargeLancer</defName>
+    <label>psicharge lancer</label>
+    <description>Focused long-barrel beam rifle designed to fracture armored targets from range.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/PsichargeLancer</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>32000</WorkToMake><Mass>4.5</Mass><AccuracyTouch>0.55</AccuracyTouch><AccuracyShort>0.72</AccuracyShort><AccuracyMedium>0.84</AccuracyMedium><AccuracyLong>0.82</AccuracyLong><RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown></statBases>
+    <costList><TM_AC_Crysteel>60</TM_AC_Crysteel><Plasteel>35</Plasteel><ComponentSpacer>2</ComponentSpacer></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_AetherBeam</researchPrerequisite><skillRequirements><Crafting>8</Crafting></skillRequirements><recipeUsers><li>FabricationBench</li></recipeUsers></recipeMaker>
+    <weaponTags><li>TM_AC_BeamGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeamHeavy</defaultProjectile><warmupTime>1.45</warmupTime><range>38</range><soundCast>ChargeLance_Fire</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_PsichargeHeavyLancer</defName>
+    <label>heavy psicharge lancer</label>
+    <description>Masterwork Ekrian beam sniper requiring an Ekrian Shard focusing lens.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/PsichargeHeavyLancer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.15</drawSize></graphicData>
+    <statBases><WorkToMake>40000</WorkToMake><Mass>5.2</Mass><AccuracyTouch>0.55</AccuracyTouch><AccuracyShort>0.78</AccuracyShort><AccuracyMedium>0.88</AccuracyMedium><AccuracyLong>0.90</AccuracyLong><RangedWeapon_Cooldown>2.35</RangedWeapon_Cooldown></statBases>
+    <costList><TM_AC_Crysteel>80</TM_AC_Crysteel><TM_AC_EkrianShard>1</TM_AC_EkrianShard><ComponentSpacer>2</ComponentSpacer></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_EkrianDesigns</researchPrerequisite><skillRequirements><Crafting>9</Crafting></skillRequirements><recipeUsers><li>FabricationBench</li></recipeUsers></recipeMaker>
+    <weaponTags><li>TM_AC_EkrianGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeamHeavy</defaultProjectile><warmupTime>1.5</warmupTime><range>43</range><burstShotCount>2</burstShotCount><ticksBetweenBurstShots>12</ticksBetweenBurstShots><soundCast>ChargeLance_Fire</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_CycleCannon</defName>
+    <label>cycle cannon</label>
+    <description>Rotary crystalline beam emitter built to suppress dense assault waves.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/CycleCannon</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.15</drawSize></graphicData>
+    <statBases><WorkToMake>38000</WorkToMake><Mass>8.2</Mass><AccuracyTouch>0.40</AccuracyTouch><AccuracyShort>0.52</AccuracyShort><AccuracyMedium>0.44</AccuracyMedium><AccuracyLong>0.32</AccuracyLong><RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown></statBases>
+    <costList><TM_AC_Crysteel>90</TM_AC_Crysteel><Plasteel>50</Plasteel><ComponentSpacer>2</ComponentSpacer></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_EkrianDesigns</researchPrerequisite><skillRequirements><Crafting>8</Crafting></skillRequirements><recipeUsers><li>FabricationBench</li></recipeUsers></recipeMaker>
+    <weaponTags><li>TM_AC_EkrianGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeam</defaultProjectile><warmupTime>1.9</warmupTime><range>30</range><burstShotCount>10</burstShotCount><ticksBetweenBurstShots>5</ticksBetweenBurstShots><soundCast>Shot_Minigun</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_PsiBeamCaster</defName>
+    <label>psibeam caster</label>
+    <description>Formerly Biotech-exclusive beam emitter reimagined for universal Aetheric use. Inflicts severe Sundered Armor.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/PsiBeamCaster</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><WorkToMake>36000</WorkToMake><Mass>4.0</Mass><AccuracyTouch>0.72</AccuracyTouch><AccuracyShort>0.78</AccuracyShort><AccuracyMedium>0.74</AccuracyMedium><AccuracyLong>0.64</AccuracyLong><RangedWeapon_Cooldown>1.75</RangedWeapon_Cooldown></statBases>
+    <costList><TM_AC_Crysteel>65</TM_AC_Crysteel><TM_AC_EkrianShard>1</TM_AC_EkrianShard><ComponentSpacer>2</ComponentSpacer></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_EkrianDesigns</researchPrerequisite><skillRequirements><Crafting>8</Crafting></skillRequirements><recipeUsers><li>FabricationBench</li></recipeUsers></recipeMaker>
+    <weaponTags><li>TM_AC_EkrianGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeam</defaultProjectile><warmupTime>1.0</warmupTime><range>27</range><burstShotCount>5</burstShotCount><ticksBetweenBurstShots>6</ticksBetweenBurstShots><soundCast>Shot_ChargeRifle</soundCast></li></verbs>
+  </ThingDef>
+
+  <!-- ==================== SPECIAL & CONSTRUCT WEAPONS ==================== -->
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>TM_AC_AnnihilationStaff</defName>
+    <label>annihilation staff</label>
+    <description>Rare Ekrian ceremonial staff projecting concussive aetheric blasts across a wide area.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/AnnihilationStaff</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.2</drawSize></graphicData>
+    <statBases><WorkToMake>42000</WorkToMake><Mass>2.8</Mass><RangedWeapon_Cooldown>3.2</RangedWeapon_Cooldown></statBases>
+    <costList><TM_AC_Crysteel>70</TM_AC_Crysteel><TM_AC_EkrianShard>2</TM_AC_EkrianShard><ComponentSpacer>1</ComponentSpacer></costList>
+    <recipeMaker><researchPrerequisite>TM_AC_Research_EkrianDesigns</researchPrerequisite><skillRequirements><Crafting>9</Crafting></skillRequirements><recipeUsers><li>FabricationBench</li></recipeUsers></recipeMaker>
+    <weaponTags><li>TM_AC_EkrianGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_Colossus</defaultProjectile><warmupTime>1.8</warmupTime><range>30</range><burstShotCount>3</burstShotCount><ticksBetweenBurstShots>14</ticksBetweenBurstShots><forcedMissRadius>2.8</forcedMissRadius><soundCast>Explosion_Bomb</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>TM_AC_PrismZapper</defName>
+    <label>psicharge siphon</label>
+    <description>Integrated crystalline emitter mounted on Prism constructs.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/PsichargeRifle</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><Mass>1.5</Mass><RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown></statBases>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <weaponTags><li>TM_AC_PrismGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeam</defaultProjectile><warmupTime>0.8</warmupTime><range>22</range><burstShotCount>2</burstShotCount><ticksBetweenBurstShots>10</ticksBetweenBurstShots><soundCast>Shot_ChargeRifle</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>TM_AC_PreserverZapper</defName>
+    <label>heavy psicharge siphon</label>
+    <description>Integrated beam array mounted on Preserver constructs.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/PsichargeLancer</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><Mass>3.5</Mass><RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown></statBases>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <weaponTags><li>TM_AC_PreserverGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_PsiBeamHeavy</defaultProjectile><warmupTime>1.1</warmupTime><range>30</range><soundCast>ChargeLance_Fire</soundCast></li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>TM_AC_ColossusCannon</defName>
+    <label>colossus cannon</label>
+    <description>Heavy artillery emitter mounted on Colossus siege constructs.</description>
+    <graphicData><texPath>Things/Item/Equipment/AethericCrystalloid/CycleCannon</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.25</drawSize></graphicData>
+    <statBases><Mass>12</Mass><RangedWeapon_Cooldown>3.4</RangedWeapon_Cooldown></statBases>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <weaponTags><li>TM_AC_ColossusGun</li></weaponTags>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>TM_AC_Proj_Colossus</defaultProjectile><warmupTime>2.0</warmupTime><range>36</range><burstShotCount>2</burstShotCount><ticksBetweenBurstShots>25</ticksBetweenBurstShots><forcedMissRadius>1.9</forcedMissRadius><soundCast>Explosion_Bomb</soundCast></li></verbs>
+  </ThingDef>
+
+</Defs>

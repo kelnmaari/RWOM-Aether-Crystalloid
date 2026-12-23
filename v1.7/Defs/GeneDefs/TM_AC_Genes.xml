@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== ENDOGENES ==================== -->
+
+  <GeneDef ParentName="GeneHairColorBase">
+    <defName>TM_AC_Gene_HairCrystallinePurple</defName>
+    <label>crystalline purple hair</label>
+    <hairColorOverride>(106, 78, 204)</hairColorOverride>
+    <selectionWeight>0.004</selectionWeight>
+    <displayOrderInCategory>501</displayOrderInCategory>
+    <randomBrightnessFactor>0.12</randomBrightnessFactor>
+  </GeneDef>
+
+  <GeneDef ParentName="GeneHairColorBase">
+    <defName>TM_AC_Gene_HairCrystallineBlue</defName>
+    <label>crystalline blue hair</label>
+    <hairColorOverride>(42, 114, 210)</hairColorOverride>
+    <selectionWeight>0.004</selectionWeight>
+    <displayOrderInCategory>502</displayOrderInCategory>
+    <randomBrightnessFactor>0.12</randomBrightnessFactor>
+  </GeneDef>
+
+  <GeneDef ParentName="GeneHairColorBase">
+    <defName>TM_AC_Gene_HairAetherCyan</defName>
+    <label>aether cyan hair</label>
+    <hairColorOverride>(74, 198, 228)</hairColorOverride>
+    <selectionWeight>0.003</selectionWeight>
+    <displayOrderInCategory>503</displayOrderInCategory>
+    <randomBrightnessFactor>0.10</randomBrightnessFactor>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>TM_AC_Gene_Attunement</defName>
+    <label>crystalline attunement</label>
+    <labelShortAdj>attuned</labelShortAdj>
+    <description>Trace organomineralized crystal woven through this carrier's nervous system heightens their sensitivity to ambient psychic and aetheric currents.</description>
+    <iconPath>UI/Icons/Genes/Gene_PsychicAbilityEnhanced</iconPath>
+    <displayCategory>Psychic</displayCategory>
+    <displayOrderInCategory>61</displayOrderInCategory>
+    <forcedTraits>
+      <li>
+        <def>TM_AC_Attunement</def>
+      </li>
+    </forcedTraits>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>lith</symbol></li>
+        <li><symbol>cryst</symbol></li>
+        <li><symbol>prism</symbol></li>
+      </prefixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ==================== ARCHOGENES (biostatArc) ==================== -->
+
+  <GeneDef>
+    <defName>TM_AC_Gene_SilicaMatrix</defName>
+    <label>silica matrix</label>
+    <labelShortAdj>crystalline</labelShortAdj>
+    <description>An archite-engineered organomineralized body lattice replaces fragile organic tissue with faceted crystalline fiber. Grants natural armor, heat/fire resilience, partial toxin resistance, complete immunity to bloodfeeder bites (no hemogen), and sheds raw resonant crystal shards upon death.</description>
+    <iconPath>UI/Icons/Genes/Gene_Robust</iconPath>
+    <displayCategory>Archite</displayCategory>
+    <displayOrderInCategory>210</displayOrderInCategory>
+    <statOffsets>
+      <ArmorRating_Sharp>0.14</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+      <ToxicResistance>0.30</ToxicResistance>
+      <ComfyTemperatureMin>4</ComfyTemperatureMin>
+      <ComfyTemperatureMax>6</ComfyTemperatureMax>
+    </statOffsets>
+    <statFactors>
+      <Flammability>0.40</Flammability>
+    </statFactors>
+    <biostatCpx>3</biostatCpx>
+    <biostatArc>2</biostatArc>
+    <marketValueFactor>1.35</marketValueFactor>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>silica</symbol></li>
+        <li><symbol>facet</symbol></li>
+      </prefixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>TM_AC_Gene_AetherResonance</defName>
+    <label>aether resonance</label>
+    <labelShortAdj>resonant</labelShortAdj>
+    <description>An archite resonance core attunes the carrier directly to RWoM's living Aether currents. Naturally awakens the Resonant racial magic class, raises ambient Aether overload tolerance by +80%, and amplifies mana regeneration and consciousness inside Pure Mana and Anima Grace flows. Replaces standalone psionic field grids.</description>
+    <iconPath>UI/Icons/Genes/Gene_PsychicAbilityExtreme</iconPath>
+    <displayCategory>Archite</displayCategory>
+    <displayOrderInCategory>211</displayOrderInCategory>
+    <forcedTraits>
+      <li>
+        <def>TM_AC_Resonant</def>
+      </li>
+    </forcedTraits>
+    <statOffsets>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+    </statOffsets>
+    <statFactors>
+      <PsychicEntropyGain MayRequire="Ludeon.RimWorld.Royalty">0.85</PsychicEntropyGain>
+    </statFactors>
+    <biostatCpx>4</biostatCpx>
+    <biostatArc>2</biostatArc>
+    <marketValueFactor>1.45</marketValueFactor>
+    <symbolPack>
+      <suffixSymbols>
+        <li><symbol>chord</symbol></li>
+        <li><symbol>resona</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>TM_AC_Gene_LithicBlood</defName>
+    <label>lithic ichor</label>
+    <labelShortAdj>lithic</labelShortAdj>
+    <description>Dense crystalline ichor circulates in place of ordinary blood. Injuries knit rapidly when bathed in dense ambient Aether or Anima Grace, but heal slowly in Aether-starved dead zones.</description>
+    <iconPath>UI/Icons/Genes/Gene_FastWoundHealing</iconPath>
+    <displayCategory>Archite</displayCategory>
+    <displayOrderInCategory>212</displayOrderInCategory>
+    <statFactors>
+      <BleedRateFactor>0.70</BleedRateFactor>
+    </statFactors>
+    <biostatCpx>2</biostatCpx>
+    <biostatArc>1</biostatArc>
+    <marketValueFactor>1.20</marketValueFactor>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>TM_AC_Gene_PrismShardGraft</defName>
+    <label>prism shard graft</label>
+    <labelShortAdj>valkyrie</labelShortAdj>
+    <description>Aggressive crystalline growth characteristic of Crystal Valkyries. Grants hardened melee strikes, tolerance for raw meat without food poisoning, faster movement, and sharp counter-resonance when wounded.</description>
+    <iconPath>UI/Icons/Genes/Gene_MeleeDamageStrong</iconPath>
+    <displayCategory>Archite</displayCategory>
+    <displayOrderInCategory>213</displayOrderInCategory>
+    <statOffsets>
+      <MoveSpeed>0.30</MoveSpeed>
+      <MeleeDodgeChance>4</MeleeDodgeChance>
+    </statOffsets>
+    <statFactors>
+      <MeleeDamageFactor>1.25</MeleeDamageFactor>
+      <FoodPoisonChance>0.0</FoodPoisonChance>
+    </statFactors>
+    <biostatCpx>3</biostatCpx>
+    <biostatArc>1</biostatArc>
+    <marketValueFactor>1.30</marketValueFactor>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>TM_AC_Gene_AetherAscensionSeed</defName>
+    <label>aether ascension seed</label>
+    <labelShortAdj>ascendant</labelShortAdj>
+    <description>A dormant archite seed capable of recording prolonged exposure to extreme Aether density and Void Haze, gradually advancing the carrier through the 8 balanced stages of Aether Ascension.</description>
+    <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
+    <displayCategory>Archite</displayCategory>
+    <displayOrderInCategory>214</displayOrderInCategory>
+    <biostatCpx>4</biostatCpx>
+    <biostatArc>3</biostatArc>
+    <marketValueFactor>1.80</marketValueFactor>
+  </GeneDef>
+
+</Defs>

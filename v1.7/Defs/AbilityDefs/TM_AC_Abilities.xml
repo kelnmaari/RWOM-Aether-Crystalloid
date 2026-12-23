@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Shatter Shard projectile -->
+  <ThingDef ParentName="BaseBullet" Class="AbilityUser.ProjectileDef_Ability">
+    <defName>TM_AC_Proj_ShatterShard</defName>
+    <label>resonant shard</label>
+    <thingClass>AbilityUser.Projectile_Ability</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(112, 168, 255)</color>
+      <drawSize>(1.2, 1.8)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>TM_AC_Shard</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0.28</armorPenetrationBase>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- 1. Shatter Shard -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_ShatterShard</defName>
+    <label>Shatter Shard</label>
+    <uiIconPath>UI/arcanebolt</uiIconPath>
+    <description>Launch a razor shard of condensed Aether at a target. Gains bonus damage and armor penetration inside dense Pure Mana, Wild Surge, or Void Haze flows.</description>
+    <manaCost>0.16</manaCost>
+    <efficiencyReductionPercent>0.05</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_ShatterShard</verbClass>
+      <tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>TM_AC_Proj_ShatterShard</defaultProjectile>
+      <abilityDef>TM_AC_ShatterShard</abilityDef>
+      <warmupTime>0.7</warmupTime>
+      <SecondsToRecharge>6</SecondsToRecharge>
+      <range>24</range>
+      <burstShotCount>1</burstShotCount>
+      <muzzleFlashScale>2</muzzleFlashScale>
+      <AlwaysHits>false</AlwaysHits>
+      <isPrimary>true</isPrimary>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 2. Envelop -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Envelop</defName>
+    <label>Envelop</label>
+    <uiIconPath>UI/arcanebarrier</uiIconPath>
+    <description>Coat yourself or a nearby ally in a faceted crystalline barrier granting temporary armor and damage reduction. Stronger in Pure Mana or Anima Grace.</description>
+    <manaCost>0.22</manaCost>
+    <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Envelop</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Envelop</abilityDef>
+      <warmupTime>0.6</warmupTime>
+      <SecondsToRecharge>28</SecondsToRecharge>
+      <range>16</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 3. Infusion -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_Infusion</defName>
+    <label>Aether Infusion</label>
+    <uiIconPath>UI/Heal</uiIconPath>
+    <description>Channel ambient Aether into yourself or an ally, sharpening consciousness, work speed, movement, and natural healing. Upgraded in dense flows or Anima Grace.</description>
+    <manaCost>0.25</manaCost>
+    <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_Infusion</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_Infusion</abilityDef>
+      <warmupTime>0.9</warmupTime>
+      <SecondsToRecharge>45</SecondsToRecharge>
+      <range>16</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 4. Conjure Crystal -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_ConjureCrystal</defName>
+    <label>Conjure Crystal</label>
+    <uiIconPath>UI/ManaMine</uiIconPath>
+    <description>Condense local Aether into a volatile crystal node at the target cell. Pair with Detonate Crystal for a resonant blast; dissipates safely back into ambient Aether after a day.</description>
+    <manaCost>0.28</manaCost>
+    <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_ConjureCrystal</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_ConjureCrystal</abilityDef>
+      <warmupTime>1.0</warmupTime>
+      <SecondsToRecharge>24</SecondsToRecharge>
+      <range>18</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 5. Detonate Crystal -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_DetonateCrystal</defName>
+    <label>Detonate Crystal</label>
+    <uiIconPath>UI/lightburst</uiIconPath>
+    <description>Shatter a conjured crystal node (or unleash a smaller resonant pulse at any targeted cell) for an Aetheric Blast. Empowered by Wild Surge and Void Haze.</description>
+    <manaCost>0.30</manaCost>
+    <efficiencyReductionPercent>0.06</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_DetonateCrystal</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_DetonateCrystal</abilityDef>
+      <warmupTime>0.7</warmupTime>
+      <SecondsToRecharge>22</SecondsToRecharge>
+      <range>22</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>true</isViolent>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+  <!-- 6. Summon Theta Prism -->
+  <TorannMagic.TMAbilityDef ParentName="BaseMagicAbility">
+    <defName>TM_AC_SummonThetaPrism</defName>
+    <label>Summon Theta Prism</label>
+    <uiIconPath>UI/manavortex</uiIconPath>
+    <description>Manifest a temporary levitating Theta Prism construct tethered to your resonance. Fights beside your colony before dissolving safely back into the Aether.</description>
+    <manaCost>0.42</manaCost>
+    <efficiencyReductionPercent>0.08</efficiencyReductionPercent>
+    <learnChance>1.0</learnChance>
+    <canCopy>false</canCopy>
+    <MainVerb Class="AbilityUser.VerbProperties_Ability">
+      <verbClass>TorannMagic.AethericCrystalloid.Verb_AC_SummonThetaPrism</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Projectile_Default</defaultProjectile>
+      <abilityDef>TM_AC_SummonThetaPrism</abilityDef>
+      <warmupTime>1.6</warmupTime>
+      <SecondsToRecharge>90</SecondsToRecharge>
+      <range>12</range>
+      <AlwaysHits>true</AlwaysHits>
+      <isViolent>false</isViolent>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+      </targetParams>
+    </MainVerb>
+  </TorannMagic.TMAbilityDef>
+
+</Defs>

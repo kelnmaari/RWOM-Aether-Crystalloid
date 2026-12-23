@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>TM_AC_ResearchTab</defName>
+    <label>Aetheric Crystalloid</label>
+  </ResearchTabDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_Reconfiguration</defName>
+    <label>aetheric reconfiguration</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Realign raw resonant crystal under pressurized Aether to forge Crysteel and attune raw Magicyte.</description>
+    <baseCost>750</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>0</researchViewX>
+    <researchViewY>0</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_ResonanceTapping</defName>
+    <label>aether resonance tapping</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Tap ambient Aether currents and conduits to drive Resonance Generators, Spires, and Resonance Lenses.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Electricity</li>
+    </prerequisites>
+    <researchViewX>0</researchViewX>
+    <researchViewY>0.9</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_ShardWeaponry</defName>
+    <label>shard weaponry</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Craft high-velocity crystalline shard launchers tailored against unarmored foes.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Gunsmithing</li>
+    </prerequisites>
+    <researchViewX>0</researchViewX>
+    <researchViewY>1.8</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_Weaving</defName>
+    <label>crystalline weaving</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Draw molten resonant crystal into flexible Crystalsilk filaments using a pressurized Strand Extractor.</description>
+    <baseCost>450</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_Reconfiguration</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <researchViewY>0</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_AetherBeam</defName>
+    <label>aether-beam weaponry</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Channel pressurized Aether through crystalline optics into armor-sundering resonant beams.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_ShardWeaponry</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>1</researchViewX>
+    <researchViewY>1.8</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_Constructs</defName>
+    <label>construct basics</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Fabricate an Aether-fed Construct Hub capable of manifesting and tethering defensive Micro Prisms.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_AetherBeam</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>2</researchViewX>
+    <researchViewY>0.9</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_ConstructsAdv</defName>
+    <label>advanced construct design</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Deploy Preserver Stations to maintain heavy autonomous crystal defenders fueled directly by Aether conduits.</description>
+    <baseCost>2400</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_Constructs</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>3</researchViewX>
+    <researchViewY>0.9</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_EkrianDesigns</defName>
+    <label>ekrian designs</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Unlock high-tier Ekrian synthesis tubes, defensive plating, and specialized crystalline optics.</description>
+    <baseCost>2800</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_Reconfiguration</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>2</researchViewX>
+    <researchViewY>1.8</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_AnimaMutation</defName>
+    <label>anima mutation</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Cultivate living Anima Prisms through either the classic flesh-sample cultivator or a peaceful Anima Grace incubator.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_EkrianDesigns</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1.8</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>TM_AC_Research_EkrianShard</defName>
+    <label>ekrian shard synthesis</label>
+    <tab>TM_AC_ResearchTab</tab>
+    <description>Synthesize rare Ekrian Shards manually at a Fabrication Bench, or coax bonus shards out of Synthesis Tubes fed with Void Haze.</description>
+    <baseCost>1700</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites>
+      <li>TM_AC_Research_EkrianDesigns</li>
+      <li>Fabrication</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>3</researchViewX>
+    <researchViewY>2.7</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

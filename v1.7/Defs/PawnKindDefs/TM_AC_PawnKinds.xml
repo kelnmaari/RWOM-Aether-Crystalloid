@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <PawnKindDef Name="TM_AC_CollectiveBase" Abstract="True">
+    <race>Human</race>
+    <defaultFactionType>TM_AC_EkrianCollective</defaultFactionType>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+    <invNutrition>2.55</invNutrition>
+    <itemQuality>Normal</itemQuality>
+    <initialResistanceRange>14~26</initialResistanceRange>
+    <initialWillRange>2~4</initialWillRange>
+    <apparelTags>
+      <li>TM_AC_Apparel</li>
+      <li>IndustrialBasic</li>
+      <li>IndustrialAdvanced</li>
+      <li>IndustrialMilitaryBasic</li>
+      <li>IndustrialMilitaryAdvanced</li>
+    </apparelTags>
+    <apparelMoney>500~1200</apparelMoney>
+    <techHediffsTags><li>Advanced</li></techHediffsTags>
+    <xenotypeSet>
+      <xenotypeChances>
+        <TM_AC_Crystalloid>1.0</TM_AC_Crystalloid>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Recruit</defName>
+    <label>ekrian recruit</label>
+    <combatPower>55</combatPower>
+    <minGenerationAge>16</minGenerationAge>
+    <maxGenerationAge>50</maxGenerationAge>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>8~14</initialResistanceRange>
+    <gearHealthRange>0.6~1.7</gearHealthRange>
+    <apparelRequired>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <weaponMoney>600~1600</weaponMoney>
+    <weaponTags><li>TM_AC_ShardGun</li></weaponTags>
+    <biocodeWeaponChance>0.05</biocodeWeaponChance>
+    <techHediffsChance>0.02</techHediffsChance>
+    <techHediffsMoney>200~1000</techHediffsMoney>
+    <inventoryOptions>
+      <skipChance>0.8</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>20~100</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>5~10</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Trooper</defName>
+    <label>ekrian trooper</label>
+    <combatPower>85</combatPower>
+    <minGenerationAge>18</minGenerationAge>
+    <maxGenerationAge>100</maxGenerationAge>
+    <initialWillRange>2~4</initialWillRange>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <gearHealthRange>0.6~1.5</gearHealthRange>
+    <apparelColor>(130, 65, 245)</apparelColor>
+    <apparelAllowHeadgearChance>0.5</apparelAllowHeadgearChance>
+    <apparelRequired>
+      <li>Apparel_ArmorHelmetRecon</li>
+      <li>TM_AC_ArmorMantle</li>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <apparelMoney>1200~2200</apparelMoney>
+    <weaponMoney>900~2400</weaponMoney>
+    <weaponTags><li>TM_AC_ShardGun</li><li>TM_AC_BeamGun</li></weaponTags>
+    <biocodeWeaponChance>0.15</biocodeWeaponChance>
+    <techHediffsChance>0.08</techHediffsChance>
+    <techHediffsMoney>1000~2000</techHediffsMoney>
+    <combatEnhancingDrugsChance>0.05</combatEnhancingDrugsChance>
+    <combatEnhancingDrugsCount>1~2</combatEnhancingDrugsCount>
+    <inventoryOptions>
+      <skipChance>0.8</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>20~100</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>5~10</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Gunner</defName>
+    <label>ekrian gunner</label>
+    <combatPower>110</combatPower>
+    <minGenerationAge>20</minGenerationAge>
+    <maxGenerationAge>160</maxGenerationAge>
+    <initialWillRange>3~6</initialWillRange>
+    <initialResistanceRange>13~31</initialResistanceRange>
+    <gearHealthRange>0.75~1.8</gearHealthRange>
+    <apparelColor>(130, 65, 245)</apparelColor>
+    <skills>
+      <li><skill>Shooting</skill><range>4~8</range></li>
+    </skills>
+    <apparelRequired>
+      <li>Apparel_ArmorHelmetRecon</li>
+      <li>Apparel_ArmorRecon</li>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <apparelMoney>5000~8000</apparelMoney>
+    <weaponMoney>1200~3200</weaponMoney>
+    <weaponTags><li>TM_AC_BeamGun</li></weaponTags>
+    <biocodeWeaponChance>0.25</biocodeWeaponChance>
+    <techHediffsChance>0.22</techHediffsChance>
+    <techHediffsMoney>2000~3000</techHediffsMoney>
+    <techHediffsRequired>
+      <li MayRequire="Ludeon.RimWorld.Royalty">DeathAcidifier</li>
+    </techHediffsRequired>
+    <combatEnhancingDrugsChance>0.10</combatEnhancingDrugsChance>
+    <combatEnhancingDrugsCount>1~2</combatEnhancingDrugsCount>
+    <inventoryOptions>
+      <skipChance>0.8</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>50~200</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>5~10</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Phalanx</defName>
+    <label>ekrian phalanx</label>
+    <combatPower>125</combatPower>
+    <minGenerationAge>20</minGenerationAge>
+    <maxGenerationAge>160</maxGenerationAge>
+    <initialWillRange>5~7</initialWillRange>
+    <initialResistanceRange>13~31</initialResistanceRange>
+    <gearHealthRange>0.75~1.8</gearHealthRange>
+    <apparelColor>(130, 65, 245)</apparelColor>
+    <skills>
+      <li><skill>Shooting</skill><range>6~8</range></li>
+    </skills>
+    <apparelRequired>
+      <li>Apparel_ArmorHelmetRecon</li>
+      <li>TM_AC_ShieldBelt</li>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <apparelMoney>2200~4500</apparelMoney>
+    <weaponMoney>1200~3200</weaponMoney>
+    <weaponTags><li>TM_AC_ShardGun</li><li>TM_AC_BeamGun</li></weaponTags>
+    <biocodeWeaponChance>0.25</biocodeWeaponChance>
+    <techHediffsChance>0.25</techHediffsChance>
+    <techHediffsMoney>2000~3000</techHediffsMoney>
+    <techHediffsRequired>
+      <li MayRequire="Ludeon.RimWorld.Royalty">DeathAcidifier</li>
+    </techHediffsRequired>
+    <inventoryOptions>
+      <skipChance>0.8</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>50~200</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>5~10</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Specialist</defName>
+    <label>ekrian specialist</label>
+    <combatPower>190</combatPower>
+    <minGenerationAge>20</minGenerationAge>
+    <maxGenerationAge>500</maxGenerationAge>
+    <initialWillRange>11~14</initialWillRange>
+    <initialResistanceRange>38~58</initialResistanceRange>
+    <itemQuality>Excellent</itemQuality>
+    <gearHealthRange>1.0~3.2</gearHealthRange>
+    <apparelColor>(75, 75, 75)</apparelColor>
+    <skills>
+      <li><skill>Shooting</skill><range>6~10</range></li>
+    </skills>
+    <apparelRequired>
+      <li>Apparel_PowerArmorHelmet</li>
+      <li>Apparel_PowerArmor</li>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <apparelMoney>6000~9000</apparelMoney>
+    <weaponMoney>1800~4500</weaponMoney>
+    <weaponTags><li>TM_AC_BeamGun</li><li>TM_AC_EkrianGun</li></weaponTags>
+    <biocodeWeaponChance>0.55</biocodeWeaponChance>
+    <techHediffsChance>0.50</techHediffsChance>
+    <techHediffsMoney>1700~3150</techHediffsMoney>
+    <techHediffsRequired>
+      <li MayRequire="Ludeon.RimWorld.Royalty">DeathAcidifier</li>
+    </techHediffsRequired>
+    <inventoryOptions>
+      <skipChance>0.2</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>50~200</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>10~30</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Archon</defName>
+    <label>ekrian archon</label>
+    <combatPower>320</combatPower>
+    <minGenerationAge>120</minGenerationAge>
+    <maxGenerationAge>1200</maxGenerationAge>
+    <initialWillRange>16~19</initialWillRange>
+    <initialResistanceRange>38~58</initialResistanceRange>
+    <itemQuality>Masterwork</itemQuality>
+    <gearHealthRange>0.95~1.8</gearHealthRange>
+    <apparelColor>(75, 75, 75)</apparelColor>
+    <skills>
+      <li><skill>Shooting</skill><range>7~9</range></li>
+    </skills>
+    <apparelRequired>
+      <li>Apparel_PowerArmorHelmet</li>
+      <li>TM_AC_ShieldBelt</li>
+      <li>TM_AC_Jumpsuit</li>
+      <li>Apparel_FlakVest</li>
+    </apparelRequired>
+    <apparelMoney>4000~7500</apparelMoney>
+    <weaponMoney>2200~6000</weaponMoney>
+    <weaponTags><li>TM_AC_EkrianGun</li></weaponTags>
+    <biocodeWeaponChance>0.85</biocodeWeaponChance>
+    <techHediffsChance>0.80</techHediffsChance>
+    <techHediffsMoney>2000~3500</techHediffsMoney>
+    <techHediffsRequired>
+      <li MayRequire="Ludeon.RimWorld.Royalty">DeathAcidifier</li>
+    </techHediffsRequired>
+    <inventoryOptions>
+      <skipChance>0.2</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>120~210</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>8~12</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_Ekarkkian</defName>
+    <label>ekarkkian</label>
+    <combatPower>390</combatPower>
+    <factionLeader>true</factionLeader>
+    <minGenerationAge>18</minGenerationAge>
+    <maxGenerationAge>1600</maxGenerationAge>
+    <initialWillRange>18~19</initialWillRange>
+    <initialResistanceRange>55~58</initialResistanceRange>
+    <itemQuality>Masterwork</itemQuality>
+    <gearHealthRange>0.95~1.8</gearHealthRange>
+    <apparelColor>(75, 75, 75)</apparelColor>
+    <skills>
+      <li><skill>Shooting</skill><range>8~15</range></li>
+    </skills>
+    <apparelRequired>
+      <li>Apparel_PowerArmorHelmet</li>
+      <li>Apparel_PowerArmor</li>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <apparelMoney>6000~10000</apparelMoney>
+    <weaponMoney>2500~6500</weaponMoney>
+    <weaponTags><li>TM_AC_EkrianGun</li></weaponTags>
+    <biocodeWeaponChance>0.85</biocodeWeaponChance>
+    <techHediffsChance>1.0</techHediffsChance>
+    <techHediffsMoney>3000~10000</techHediffsMoney>
+    <techHediffsRequired>
+      <li MayRequire="Ludeon.RimWorld.Royalty">DeathAcidifier</li>
+    </techHediffsRequired>
+    <inventoryOptions>
+      <skipChance>0.2</skipChance>
+      <subOptionsChooseOne>
+        <li><thingDef>Silver</thingDef><countRange>120~210</countRange></li>
+        <li><thingDef>TM_AC_Crysteel</thingDef><countRange>8~12</countRange></li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <!-- Escaped Crystalloids & Valkyries for Outlander / Pirate world encounters -->
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_CrystalloidRefugee</defName>
+    <label>crystalloid refugee</label>
+    <combatPower>60</combatPower>
+    <defaultFactionType>OutlanderCivil</defaultFactionType>
+    <apparelRequired>
+      <li>TM_AC_Jumpsuit</li>
+    </apparelRequired>
+    <weaponMoney>300~900</weaponMoney>
+    <weaponTags><li>TM_AC_ShardGun</li><li>SimpleGun</li></weaponTags>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_CrystalloidMercenary</defName>
+    <label>crystalloid mercenary</label>
+    <combatPower>115</combatPower>
+    <defaultFactionType>Pirate</defaultFactionType>
+    <skills>
+      <li><skill>Shooting</skill><range>5~10</range></li>
+    </skills>
+    <apparelRequired>
+      <li>TM_AC_Jumpsuit</li>
+      <li>TM_AC_ArmorMantle</li>
+    </apparelRequired>
+    <apparelMoney>1200~2800</apparelMoney>
+    <weaponMoney>900~2600</weaponMoney>
+    <weaponTags><li>TM_AC_ShardGun</li><li>TM_AC_BeamGun</li></weaponTags>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="TM_AC_CollectiveBase">
+    <defName>TM_AC_ValkyrieRefugee</defName>
+    <label>crystal valkyrie</label>
+    <combatPower>130</combatPower>
+    <defaultFactionType>OutlanderCivil</defaultFactionType>
+    <fixedGender>Female</fixedGender>
+    <xenotypeSet>
+      <xenotypeChances>
+        <TM_AC_Valkyrie>1.0</TM_AC_Valkyrie>
+      </xenotypeChances>
+    </xenotypeSet>
+    <weaponMoney>500~1400</weaponMoney>
+    <weaponTags><li>MedievalMeleeDecent</li><li>TM_AC_ShardGun</li></weaponTags>
+  </PawnKindDef>
+
+</Defs>

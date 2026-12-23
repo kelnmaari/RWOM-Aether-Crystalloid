@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Dropdown groups keep the TM_RWoM Architect tab clean -->
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AC_Dropdown_Industry</defName>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AC_Dropdown_Power</defName>
+  </DesignatorDropdownGroupDef>
+
+  <!-- 1. Crysteel Refinery (IAetherPipeConsumer, solar-flare immune) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_CrysteelRefinery</defName>
+    <label>crysteel refinery</label>
+    <description>Refines raw Resonant Crystal into Crysteel using pressurized Aether pipes instead of electricity. Immune to solar flares; reacts to all 5 Aether fluid aspects.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/CrysteelRefinery</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2, 1.4)</drawSize>
+    </graphicData>
+    <size>(2, 1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Industry</designatorDropdown>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0, 0, -1)</interactionCellOffset>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToBuild>5500</WorkToBuild>
+      <Flammability>0.15</Flammability>
+      <Mass>35</Mass>
+      <Beauty>0</Beauty>
+    </statBases>
+    <costList>
+      <Steel>120</Steel>
+      <TM_AC_Crystal>40</TM_AC_Crystal>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>80</fuelCapacity>
+        <fuelFilter>
+          <thingDefs><li>TM_AC_Crystal</li></thingDefs>
+        </fuelFilter>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>40</maxBufferUnits>
+        <baseDrainPerSecond>0.14</baseDrainPerSecond>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACRefiner">
+        <thingToSpawn>TM_AC_Crysteel</thingToSpawn>
+        <spawnCount>4</spawnCount>
+        <spawnIntervalRange>5000~5600</spawnIntervalRange>
+        <requiresAetherPipe>true</requiresAetherPipe>
+        <requiresFuel>true</requiresFuel>
+        <fuelCostPerBatch>12</fuelCostPerBatch>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(92, 198, 255, 0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_Reconfiguration</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 2. Strand Extractor (Crystalsilk) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_StrandExtractor</defName>
+    <label>strand extractor</label>
+    <description>Draws flexible Crystalsilk filaments from raw Resonant Crystal using pressurized Aether pipes instead of electricity. Immune to solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/StrandExtractor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2, 1.4)</drawSize>
+    </graphicData>
+    <size>(2, 1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Industry</designatorDropdown>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0, 0, -1)</interactionCellOffset>
+    <statBases>
+      <MaxHitPoints>380</MaxHitPoints>
+      <WorkToBuild>5500</WorkToBuild>
+      <Flammability>0.15</Flammability>
+      <Mass>32</Mass>
+    </statBases>
+    <costList>
+      <Steel>110</Steel>
+      <TM_AC_Crystal>40</TM_AC_Crystal>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>80</fuelCapacity>
+        <fuelFilter>
+          <thingDefs><li>TM_AC_Crystal</li></thingDefs>
+        </fuelFilter>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>40</maxBufferUnits>
+        <baseDrainPerSecond>0.12</baseDrainPerSecond>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACRefiner">
+        <thingToSpawn>TM_AC_Crystalsilk</thingToSpawn>
+        <spawnCount>4</spawnCount>
+        <spawnIntervalRange>7800~8800</spawnIntervalRange>
+        <requiresAetherPipe>true</requiresAetherPipe>
+        <requiresFuel>true</requiresFuel>
+        <fuelCostPerBatch>10</fuelCostPerBatch>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(156, 118, 255, 0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_Weaving</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 3. Progenitor Synthesis Tubes (condenses Crystal from pressurized Aether; Void Haze yields bonus Ekrian Shard chance) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_SynthesisTubes</defName>
+    <label>synthesis tubes</label>
+    <description>Condenses raw Resonant Crystal directly from pressurized Aether pipes without electrical power. Feeding Void Haze grants a 12% chance to precipitate a bonus Ekrian Shard at the cost of ambient Void Haze leakage.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/SynthesisTubes</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2, 2.2)</drawSize>
+    </graphicData>
+    <size>(2, 2)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1.0</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Industry</designatorDropdown>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <statBases>
+      <MarketValue>1850</MarketValue>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Mass>40</Mass>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <TM_AC_Crysteel>140</TM_AC_Crysteel>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>60</maxBufferUnits>
+        <baseDrainPerSecond>0.22</baseDrainPerSecond>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACRefiner">
+        <thingToSpawn>TM_AC_Crystal</thingToSpawn>
+        <spawnCount>25</spawnCount>
+        <spawnIntervalRange>42000~58000</spawnIntervalRange>
+        <requiresAetherPipe>true</requiresAetherPipe>
+        <requiresFuel>false</requiresFuel>
+        <bonusVoidThingDef>TM_AC_EkrianShard</bonusVoidThingDef>
+        <bonusVoidCount>1</bonusVoidCount>
+        <bonusVoidChance>0.12</bonusVoidChance>
+      </li>
+      <li Class="CompProperties_Explosive">
+        <wickTicks>240</wickTicks>
+        <explosiveRadius>5.5</explosiveRadius>
+        <explosiveDamageType>TM_AC_PsiBlast</explosiveDamageType>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(108, 108, 255, 0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_EkrianDesigns</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 4. Resonance Generator (2x2) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_ResonanceGenerator</defName>
+    <label>resonance generator</label>
+    <description>Converts live ambient Aether currents (and optional pressurized pipe boosts) straight into steady electrical power. Replaces standalone psionic field generators.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/ResonanceGenerator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2, 2.2)</drawSize>
+    </graphicData>
+    <size>(2, 2)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>100</pathCost>
+    <fillPercent>0.9</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Power</designatorDropdown>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>2800</WorkToBuild>
+      <Flammability>0.25</Flammability>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <TM_AC_Crysteel>25</TM_AC_Crysteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>25</maxBufferUnits>
+        <baseDrainPerSecond>0.06</baseDrainPerSecond>
+        <suppressGlowerWhenUnpressurized>false</suppressGlowerWhenUnpressurized>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACResonancePower">
+        <basePowerConsumption>-1400</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+        <passiveFraction>0.45</passiveFraction>
+        <activeFraction>0.55</activeFraction>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Explosive">
+        <wickTicks>240</wickTicks>
+        <explosiveRadius>3.9</explosiveRadius>
+        <explosiveDamageType>TM_AC_PsiBlast</explosiveDamageType>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>5</glowRadius>
+        <glowColor>(108, 84, 240, 0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_ResonanceTapping</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 5. Resonance Spire (4x4 heavy generator) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_ResonanceSpire</defName>
+    <label>resonance spire</label>
+    <description>Massive crystalline collector array that turns dense ambient Aether and conduit pressure into immense colony electricity. Explodes violently if destroyed.</description>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/ResonanceSpire</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4.4, 4.4)</drawSize>
+    </graphicData>
+    <size>(4, 4)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1.0</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Power</designatorDropdown>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>520</MaxHitPoints>
+      <WorkToBuild>6200</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <Steel>280</Steel>
+      <TM_AC_Crysteel>110</TM_AC_Crysteel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>50</maxBufferUnits>
+        <baseDrainPerSecond>0.12</baseDrainPerSecond>
+        <suppressGlowerWhenUnpressurized>false</suppressGlowerWhenUnpressurized>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACResonancePower">
+        <basePowerConsumption>-7000</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+        <passiveFraction>0.45</passiveFraction>
+        <activeFraction>0.55</activeFraction>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Explosive">
+        <wickTicks>240</wickTicks>
+        <explosiveRadius>9.5</explosiveRadius>
+        <explosiveDamageType>TM_AC_PsiBlast</explosiveDamageType>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>9</glowRadius>
+        <glowColor>(108, 84, 240, 0)</glowColor>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_ResonanceTapping</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 6. Resonance Lens (1x1 live Aether readout) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_ResonanceLens</defName>
+    <label>resonance lens</label>
+    <description>Compact crystalline sensor reporting the live ambient Aether density and dominant fluid aspect at its cell.</description>
+    <thingClass>TorannMagic.AethericCrystalloid.Building_ACResonanceLens</thingClass>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/ResonanceLens</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.1, 1.1)</drawSize>
+    </graphicData>
+    <size>(1, 1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>25</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Power</designatorDropdown>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>3</Beauty>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <TM_AC_Crystal>20</TM_AC_Crystal>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>TM_AC_Research_ResonanceTapping</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 7. Crystalline Panel Wall -->
+  <ThingDef ParentName="Wall">
+    <defName>TM_AC_PanelWall</defName>
+    <label>crystalline panel wall</label>
+    <description>Faceted architectural wall designed for Crysteel and Resonant Crystal. Angled panels deflect bullets harmlessly away, though explosions still crack them.</description>
+    <stuffCategories>
+      <li>TM_AC_Crystalline</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>5</costStuffCount>
+    <statBases>
+      <MaxHitPoints>360</MaxHitPoints>
+      <WorkToBuild>180</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <damageMultipliers>
+      <li>
+        <damageDef>Bullet</damageDef>
+        <multiplier>0</multiplier>
+      </li>
+    </damageMultipliers>
+    <designationCategory>TM_RWoM</designationCategory>
+    <researchPrerequisites>
+      <li>TM_AC_Research_Reconfiguration</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

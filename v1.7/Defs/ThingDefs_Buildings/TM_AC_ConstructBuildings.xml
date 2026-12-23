@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AC_Dropdown_Constructs</defName>
+  </DesignatorDropdownGroupDef>
+
+  <!-- Player Construct Hub (Micro Prisms) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_ConstructHub</defName>
+    <label>construct hub</label>
+    <description>Aether-fed defensive station maintaining up to three Micro Prisms. If Aether pressure drops, tethered constructs enter stasis rather than shattering. Inherits fluid aspect bonuses from its connected conduit.</description>
+    <thingClass>TorannMagic.AethericCrystalloid.Building_ACConstructHub</thingClass>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/ConstructHub</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <size>(1, 1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Constructs</designatorDropdown>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToBuild>6500</WorkToBuild>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <costList>
+      <Steel>160</Steel>
+      <TM_AC_Crysteel>50</TM_AC_Crysteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(108, 92, 232, 0)</glowColor></li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>40</maxBufferUnits>
+        <baseDrainPerSecond>0.10</baseDrainPerSecond>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="TorannMagic.AethericCrystalloid.ModExtension_ACConstructHub">
+        <spawnKind>TM_AC_MicroPrism</spawnKind>
+        <maxSpawns>3</maxSpawns>
+        <initialSpawnDelayTicks>500</initialSpawnDelayTicks>
+        <spawnIntervalTicks>15000</spawnIntervalTicks>
+        <spawnRadius>3</spawnRadius>
+        <usesAetherPipe>true</usesAetherPipe>
+      </li>
+    </modExtensions>
+    <researchPrerequisites>
+      <li>TM_AC_Research_Constructs</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- Player Preserver Station -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_PreserverStation</defName>
+    <label>preserver station</label>
+    <description>Heavy Aether-fed construct cradle that sustains a single elite Preserver defender. Applies aspect infusions based on the connected fluid.</description>
+    <thingClass>TorannMagic.AethericCrystalloid.Building_ACConstructHub</thingClass>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/PreserverStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2, 2.2)</drawSize>
+    </graphicData>
+    <size>(2, 2)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.60</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Constructs</designatorDropdown>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>380</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <costList>
+      <Steel>260</Steel>
+      <TM_AC_Crysteel>120</TM_AC_Crysteel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(92, 198, 255, 0)</glowColor></li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>60</maxBufferUnits>
+        <baseDrainPerSecond>0.18</baseDrainPerSecond>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="TorannMagic.AethericCrystalloid.ModExtension_ACConstructHub">
+        <spawnKind>TM_AC_Preserver</spawnKind>
+        <maxSpawns>1</maxSpawns>
+        <initialSpawnDelayTicks>500</initialSpawnDelayTicks>
+        <spawnIntervalTicks>45000</spawnIntervalTicks>
+        <spawnRadius>3</spawnRadius>
+        <usesAetherPipe>true</usesAetherPipe>
+      </li>
+    </modExtensions>
+    <researchPrerequisites>
+      <li>TM_AC_Research_ConstructsAdv</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- Peaceful Anima Prism Incubator -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_AnimaIncubator</defName>
+    <label>anima incubator</label>
+    <description>Peaceful alternative to flesh slicing: grows a docile Anima Prism over 2 days from 30 Resonant Crystal and pressurized Aether (50% faster on Anima Grace). Warning: Void Haze or Necrotic Miasma births a hostile Prism!</description>
+    <thingClass>TorannMagic.AethericCrystalloid.Building_ACAnimaIncubator</thingClass>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/AnimaIncubator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <size>(1, 1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.55</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>TM_RWoM</designationCategory>
+    <designatorDropdown>TM_AC_Dropdown_Constructs</designatorDropdown>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>4200</WorkToBuild>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <TM_AC_Crysteel>50</TM_AC_Crysteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>60</fuelCapacity>
+        <fuelFilter><thingDefs><li>TM_AC_Crystal</li></thingDefs></fuelFilter>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="TorannMagic.AethericCrystalloid.CompProperties_ACPipeConsumer">
+        <maxBufferUnits>40</maxBufferUnits>
+        <baseDrainPerSecond>0.12</baseDrainPerSecond>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(92, 240, 212, 0)</glowColor></li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AC_Research_AnimaMutation</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- Classic dark cultivation tool + bud hatchling -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AC_AnimaCultivator</defName>
+    <label>anima cultivator</label>
+    <description>Single-use crystalline scalpel that lifts a non-fatal tissue sample from a Silica Matrix carrier or Anima Prism to seed a growing Anima Bud.</description>
+    <graphicData>
+      <texPath>Things/Item/AethericCrystalloid/AnimaCultivator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <WorkToMake>2800</WorkToMake>
+      <MarketValue>780</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>TableMachining</li></recipeUsers>
+      <skillRequirements><Crafting>4</Crafting></skillRequirements>
+      <researchPrerequisite>TM_AC_Research_AnimaMutation</researchPrerequisite>
+    </recipeMaker>
+    <costList>
+      <TM_AC_Crysteel>40</TM_AC_Crysteel>
+      <TM_AC_EkrianShard>1</TM_AC_EkrianShard>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Use anima cultivator</useLabel>
+        <useDuration>20</useDuration>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>TorannMagic.AethericCrystalloid.CompTargetable_CrystalloidSample</compClass>
+      </li>
+      <li>
+        <compClass>TorannMagic.AethericCrystalloid.CompTargetEffect_CultivateAnimaBud</compClass>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AC_AnimaBud</defName>
+    <label>anima prism bud</label>
+    <description>A living crystalline sample rapidly maturing into a docile Anima Prism.</description>
+    <graphicData>
+      <texPath>Things/Item/AethericCrystalloid/AnimaBud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.85, 0.85)</drawSize>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <statBases>
+      <MarketValue>120</MarketValue>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>0.25</hatcherDaystoHatch>
+        <hatcherPawn>TM_AC_AnimaPrism</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- Hostile Collective Siege Hub & Skyfaller -->
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>TM_AC_ShipPartIncoming</defName>
+    <label>collective siege hub (incoming)</label>
+    <size>(4, 4)</size>
+    <skyfaller>
+      <shadow>Things/Skyfaller/SkyfallerShadowRectangle</shadow>
+      <shadowSize>(6, 6)</shadowSize>
+      <explosionRadius>4.5</explosionRadius>
+      <explosionDamage>TM_AC_PsiBlast</explosionDamage>
+      <cameraShake>1</cameraShake>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AC_CollectiveSiegeHub</defName>
+    <label>ekrian siege hub</label>
+    <description>Hostile Ekrian Collective drop-station that poisons ambient Aether with Void Haze while manufacturing attacking crystalline constructs. Destroy it promptly!</description>
+    <thingClass>TorannMagic.AethericCrystalloid.Building_ACConstructHub</thingClass>
+    <graphicData>
+      <texPath>Buildings/AethericCrystalloid/CollectiveSiegeHub</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4.4, 4.4)</drawSize>
+    </graphicData>
+    <size>(4, 4)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>120</pathCost>
+    <fillPercent>1.0</fillPercent>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <damageMultipliers>
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>1.25</multiplier>
+      </li>
+    </damageMultipliers>
+    <killedLeavings>
+      <TM_AC_Crysteel>120</TM_AC_Crysteel>
+      <Plasteel>35</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+      <TM_AC_EkrianShard>1</TM_AC_EkrianShard>
+    </killedLeavings>
+    <building>
+      <claimable>false</claimable>
+      <roofCollapseDamageMultiplier>0.2</roofCollapseDamageMultiplier>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>8</glowRadius><glowColor>(192, 52, 212, 0)</glowColor></li>
+    </comps>
+    <modExtensions>
+      <li Class="TorannMagic.AethericCrystalloid.ModExtension_ACConstructHub">
+        <spawnKind>TM_AC_Prism</spawnKind>
+        <extraSpawnKinds>
+          <li>TM_AC_Preserver</li>
+        </extraSpawnKinds>
+        <extraSpawnChance>0.28</extraSpawnChance>
+        <maxSpawns>16</maxSpawns>
+        <initialSpawnDelayTicks>1200</initialSpawnDelayTicks>
+        <spawnIntervalTicks>2500</spawnIntervalTicks>
+        <spawnRadius>5</spawnRadius>
+        <isSiegeHub>true</isSiegeHub>
+        <usesAetherPipe>false</usesAetherPipe>
+        <siegeEmissionPerPulse>0.25</siegeEmissionPerPulse>
+        <siegeEmissionIntervalTicks>600</siegeEmissionIntervalTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

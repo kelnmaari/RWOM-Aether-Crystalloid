@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} has silica matrix biology instead of blood and cannot be fed upon for hemogen.</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>Aether Resonance ({0}% density)</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>Dominant flow: {0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>Pure Mana — balanced mana flow and heightened consciousness.</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>Anima Grace — accelerated lithic regeneration and calm mind.</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>Wild Surge — amplified spell power, elevated overload pressure.</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>Necrotic Miasma — harsh on living tissue, resonates with dark/Ekrian power.</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>Void Haze — unstable mind strain, accelerates Aether Ascension growth.</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>Aether-starved zone — lithic ichor heals sluggishly.</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>Overload tolerance bonus: +80% (limit: {0}%)</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>Cannot conjure a crystal node on that cell.</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>Cannot summon another Theta Prism (max {0} active).</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>Aether Flow disabled (neutral mode).</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>Aether: {0} / {1} ({2})</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>Unpressurized — Aether: {0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>Needs at least {0} resonant crystal loaded.</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>Next {0} in: {1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>Ambient Aether density: {0}%</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>Aether readout: {0}% — {1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>Tethered constructs: {0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>Next crystal growth in: {0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>Anima incubation: {0}%</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>An Anima Prism has emerged from the incubator!</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>Corrupted Aether twisted the incubator — a hostile Prism emerged!</TM_AC_Incubator_Corrupted>
+</LanguageData>

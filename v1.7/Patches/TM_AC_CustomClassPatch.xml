@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TorannMagic.TM_CustomClassDef[defName="TM_CustomClasses"]/customClasses</xpath>
+    <value>
+      <!-- Racial advanced magic class granted automatically to TM_AC_Gene_AetherResonance carriers -->
+      <li>
+        <classTrait>TM_AC_Resonant</classTrait>
+        <traitDegree>0</traitDegree>
+        <classHediff></classHediff>
+        <showHediffOnGizmo>false</showHediffOnGizmo>
+        <classTexturePath>brightMageMark</classTexturePath>
+        <classIconPath>PsiMark</classIconPath>
+        <classIconColor>(0.38, 0.78, 1.0)</classIconColor>
+        <tornScript></tornScript>
+        <fullScript></fullScript>
+        <classMageAbilities>
+          <li>TM_AC_ShatterShard</li>
+          <li>TM_AC_Envelop</li>
+          <li>TM_AC_Infusion</li>
+          <li>TM_AC_ConjureCrystal</li>
+          <li>TM_AC_DetonateCrystal</li>
+          <li>TM_AC_SummonThetaPrism</li>
+        </classMageAbilities>
+        <learnableSpells>
+        </learnableSpells>
+        <canLearnCantrips>true</canLearnCantrips>
+        <classFighterAbilities>
+        </classFighterAbilities>
+        <learnableSkills>
+        </learnableSkills>
+        <canLearnKnacks>false</canLearnKnacks>
+        <isMage>true</isMage>
+        <isFighter>false</isFighter>
+        <isNecromancer>false</isNecromancer>
+        <isUndead>false</isUndead>
+        <isAndroid>false</isAndroid>
+        <isAdvancedClass>true</isAdvancedClass>
+        <advancedClassOptions>
+          <requiresBaseClass>false</requiresBaseClass>
+          <canSpawnWithClass>false</canSpawnWithClass>
+          <removesRequiredTrait>false</removesRequiredTrait>
+          <requiredTraits></requiredTraits>
+          <disallowedTraits></disallowedTraits>
+        </advancedClassOptions>
+        <shouldShow>true</shouldShow>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BasePawn">
+    <defName>TM_AC_ThetaPrism</defName>
+    <label>theta prism</label>
+    <description>A compact levitating crystalline construct condensed from ambient Aether by a Resonant caster. Defends its summoner with sharp shard strikes before dissolving back into the flow.</description>
+    <statBases>
+      <MoveSpeed>4.6</MoveSpeed>
+      <PainShockThreshold>0.99</PainShockThreshold>
+      <ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+      <PsychicSensitivity>1.2</PsychicSensitivity>
+      <ToxicResistance>1.0</ToxicResistance>
+      <Flammability>0</Flammability>
+      <ComfyTemperatureMin>-200</ComfyTemperatureMin>
+      <ComfyTemperatureMax>250</ComfyTemperatureMax>
+      <MeatAmount>0</MeatAmount>
+      <LeatherAmount>0</LeatherAmount>
+    </statBases>
+    <tools>
+      <li>
+        <label>crystal facet</label>
+        <capacities>
+          <li>Cut</li>
+          <li>Stab</li>
+        </capacities>
+        <power>11</power>
+        <cooldownTime>1.4</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <race>
+      <thinkTreeMain>Animal</thinkTreeMain>
+      <thinkTreeConstant>AnimalConstant</thinkTreeConstant>
+      <body>MechanicalCentipede</body>
+      <intelligence>ToolUser</intelligence>
+      <fleshType>Mechanoid</fleshType>
+      <baseBodySize>0.6</baseBodySize>
+      <baseHealthScale>0.9</baseHealthScale>
+      <lifeExpectancy>50</lifeExpectancy>
+      <needsRest>false</needsRest>
+      <hasGenders>false</hasGenders>
+      <foodType>None</foodType>
+      <wildness>0</wildness>
+      <trainability>Advanced</trainability>
+      <canBePredatorPrey>false</canBePredatorPrey>
+      <soundMeleeHitPawn>Pawn_Melee_MechanoidBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_MechanoidBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_MechanoidBash_Miss</soundMeleeMiss>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+    </race>
+    <butcherProducts><TM_AC_Crystal>6</TM_AC_Crystal></butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef>
+    <defName>TM_AC_ThetaPrism</defName>
+    <label>theta prism</label>
+    <race>TM_AC_ThetaPrism</race>
+    <combatPower>65</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Pawns/AethericCrystalloid/Prism</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+</Defs>
