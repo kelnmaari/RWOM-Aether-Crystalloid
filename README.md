@@ -1,14 +1,56 @@
-# RWoM: Aetheric Crystalloid
+**English** | [Русский](./README.ru.md)
 
-Independent RimWorld 1.7 add-on for **A RimWorld of Magic: Aetheric** (`Torann.ARimworldOfMagic`), using native **Biotech** xenotypes and archogenes (no HAR dependency).
+# RWoM: Aetheric Crystalloid (RimWorld 1.7)
 
-Inspired by **Crystalloid** ([Steam Workshop 1571323744](https://steamcommunity.com/sharedfiles/filedetails/?id=1571323744)) by **AtomicRavioli**. All code, XML definitions, and Aether integrations are a clean-room reimplementation tailored to RWoM's `AetherFlow` ecosystem.
+[![RimWorld 1.7](https://img.shields.io/badge/RimWorld-1.7-blue.svg)](https://rimworldgame.com/)
+[![License: BSD 3-Clause](https://img.shields.io/badge/License-BSD%203--Clause-green.svg)](./LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2.svg)](https://discord.gg/H2KPpBn4w6)
+[![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-3861672419-1b2838.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861672419)
 
-## Status: Stages 0–4 Code Complete (custom 6-variant textures pending)
-- **Stage 0–1:** Add-on scaffold (`net10.0`, `TorannMagic.AethericCrystalloid.dll`), 3 Biotech xenotypes (`TM_AC_Crystalloid`, `TM_AC_Biolithic`, `TM_AC_Valkyrie`), 5 Archogenes (`SilicaMatrix`, `AetherResonance`, `LithicBlood`, `PrismShardGraft`, `AetherAscensionSeed`), `AetherFlow` symbiosis (`AmbientAetherInfluenceUtility.Evaluate` postfix + `TM_AC_AetherResonanceHD` + balanced 8-stage `TM_AC_AetherAscensionHD`), bloodfeeder immunity, death crystal shards, `TM_AC_Resonant` racial RWoM advanced magic class with 6 abilities (`Shatter Shard`, `Envelop`, `Infusion`, `Conjure Crystal`, `Detonate Crystal`, `Summon Theta Prism`), and `TM_AC_Disconnected` scenario.
-- **Stage 2:** `TM_AC_MineableCrystal`, `TM_AC_Crysteel`, `TM_AC_Crystalsilk`, `TM_AC_EkrianShard`, 10-tech `TM_AC_ResearchTab`, `IAetherPipeConsumer` production/synthesis (`TM_AC_CrysteelRefinery`, `TM_AC_StrandExtractor`, `TM_AC_SynthesisTubes`), `TM_AC_ResonanceGenerator`, `TM_AC_ResonanceSpire`, `TM_AC_ResonanceLens`, `TM_AC_PanelWall`.
-- **Stage 3:** All 7 constructs (`MicroPrism`, `Prism`, `AnimaPrism`, `Guardian`, `Specter`, `Preserver`, `Colossus`) + `ThetaPrism`, rewritten `Building_ACConstructHub` (stasis instead of crash/death when unpressurized, fluid aspect infusion, hostile Void Haze emission), `TM_AC_ConstructHub`, `TM_AC_PreserverStation`, `Anima Prism` ecology, and dual cultivation paths (`TM_AC_AnimaCultivator` + peaceful `TM_AC_AnimaIncubator`).
-- **Stage 4:** Full Shard & Psicharge/Beam weapon lines (`TM_AC_PsiBeamCaster`, `TM_AC_AnnihilationStaff`, construct weapons), `TM_AC_ShieldBelt` (Aether-accelerated recharge), `TM_AC_Jumpsuit`, `TM_AC_ArmorMantle`, `TM_AC_EkrianCollective` faction + full roster + `TM_AC_CollectiveShipPartCrash` siege hub incident, safe Valkyrie Outlander/Pirate injection, optional Royalty `TM_AC_AnimusCrystal` & `TM_AC_EkrianMonolith`.
+An independent **Biotech-native** spiritual successor and clean-room reimplementation inspired by **Crystalloid** ([Steam Workshop 1571323744](https://steamcommunity.com/sharedfiles/filedetails/?id=1571323744)) by **AtomicRavioli**, rebuilt for **RimWorld 1.7**, **Biotech**, and **A RimWorld of Magic: Aetheric** (zero HAR dependency).
 
-## Next Step
-- **Stage 5:** Custom 6-variant texture art pass (vanilla + original mod silhouette references), 9-language pack, Wiki/Codex integration, graphical RimWorld acceptance test, and local installation.
+---
+
+## Ecosystem & Repositories
+
+| Mod | GitHub | Steam Workshop |
+| --- | --- | --- |
+| **A RimWorld of Magic: Aetheric** *(Content)* | [kelnmaari/RWoM](https://github.com/kelnmaari/RWoM) | [3823345404](https://steamcommunity.com/sharedfiles/filedetails/?id=3823345404) |
+| **RWoM Core: Aetheric** *(Shared API)* | [kelnmaari/RWOM-Core](https://github.com/kelnmaari/RWOM-Core) | [3833946439](https://steamcommunity.com/sharedfiles/filedetails/?id=3833946439) |
+| **RWoM Integrations: Aetheric** *(Optional Adapters)* | [kelnmaari/RWOM-Integrations](https://github.com/kelnmaari/RWOM-Integrations) | [3833946677](https://steamcommunity.com/sharedfiles/filedetails/?id=3833946677) |
+| **RWoM: Aether Appliances** *(Addon)* | [kelnmaari/RWOM-Aether-Appliance](https://github.com/kelnmaari/RWOM-Aether-Appliance) | [3860258171](https://steamcommunity.com/sharedfiles/filedetails/?id=3860258171) |
+| **RWoM: Aether Realms** *(Addon)* | [kelnmaari/RWOM-Aether-Realms](https://github.com/kelnmaari/RWOM-Aether-Realms) | [3860261079](https://steamcommunity.com/sharedfiles/filedetails/?id=3860261079) |
+| **RWoM: Aetheric Crystalloid** *(This repo)* | [kelnmaari/RWOM-Aether-Crystalloid](https://github.com/kelnmaari/RWOM-Aether-Crystalloid) | [3861672419](https://steamcommunity.com/sharedfiles/filedetails/?id=3861672419) |
+| **RWoM: Xenotype & Race Support** *(Addon)* | [kelnmaari/RWOM-Race-Support](https://github.com/kelnmaari/RWOM-Race-Support) | [3861877811](https://steamcommunity.com/sharedfiles/filedetails/?id=3861877811) |
+
+---
+
+## Key Features
+
+- **Biotech Xenotypes & Archogenes (zero HAR)** — *Aetheric Crystalloid*, *Biolithic*, and *Crystal Valkyrie* xenotypes with inheritable genes and 5 unique Archite archogenes.
+- **Deep AetherFlow Symbiosis** — integrates directly into RWoM's living Aether simulation across all 5 fluid aspects.
+- **Three Racial RWoM Classes (`Resonant`, `Ekris`, `Biolith`)** — pawns with Aether Resonance awaken one of three advanced magic classes with equal chance (Classic & Class Progression 2.0 compatible), totaling **18 unique innate abilities**.
+- **Crystal Industry** — Crysteel, Crystalsilk, Ekrian Shards, Mineable Crystal, 10-tech research tree, `IAetherPipeConsumer` refineries/synthesis tubes, Resonance Generator/Spire, Resonance Lens, and Panel Wall.
+- **Constructs & Anima Prism Ecology** — 7 constructs + Theta Prism, Construct Hub & Preserver Station with stasis-on-low-pressure and aspect infusions, plus dual cultivation paths.
+- **Custom Arsenal & Ekrian Collective** — 10 custom Shard/Psicharge/Ekrian weapons, fitted Armored Mantle, Aether-recharging Psi-Shield Belt, hostile Ekrian Collective faction, and Collective Siege Hub incident.
+- **Optional Royalty Support** — Animus Crystal & Ekrian Monolith meditation shrines.
+
+---
+
+## Requirements & Load Order
+
+1. [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
+2. **Biotech DLC**
+3. [RWoM Core: Aetheric](https://github.com/kelnmaari/RWOM-Core)
+4. [A RimWorld of Magic: Aetheric](https://github.com/kelnmaari/RWoM)
+5. **RWoM: Aetheric Crystalloid** *(this repository)*
+
+---
+
+## Credits & License
+
+- **Author:** HUGINN (`kelnmaari`)
+- **Inspiration credit:** AtomicRavioli's *Crystalloid* (`1571323744`). All code, artwork, and Aether-integrated design in this addon are an independent reimplementation.
+- **Discord:** https://discord.gg/H2KPpBn4w6
+- **Issues / PRs:** [github.com/kelnmaari/RWOM-Aether-Crystalloid](https://github.com/kelnmaari/RWOM-Aether-Crystalloid/issues)
+- **License:** **BSD 3-Clause** — see [`LICENSE`](./LICENSE) (Copyright © 2026 HUGINN).
