@@ -409,6 +409,8 @@ namespace TorannMagic.AethericCrystalloid
     {
         private float cachedOutput;
         private int lastDensityPct = 50;
+        private CompACPipeConsumer cachedPipe;
+        private MapComponent_AetherFlow cachedFlow;
 
         protected override float DesiredPowerOutput => cachedOutput;
 
@@ -435,6 +437,8 @@ namespace TorannMagic.AethericCrystalloid
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
+            cachedPipe = parent.GetComp<CompACPipeConsumer>();
+            cachedFlow = parent.Map?.GetComponent<MapComponent_AetherFlow>();
             Recalculate();
         }
 
@@ -465,7 +469,7 @@ namespace TorannMagic.AethericCrystalloid
             float avgDensity = 0.5f;
             if (flowEnabled)
             {
-                var flow = parent.Map.GetComponent<MapComponent_AetherFlow>();
+                var flow = cachedFlow ?? (cachedFlow = parent.Map.GetComponent<MapComponent_AetherFlow>());
                 if (flow != null)
                 {
                     CellRect rect = parent.OccupiedRect();
@@ -483,7 +487,7 @@ namespace TorannMagic.AethericCrystalloid
                 }
             }
 
-            var pipe = parent.GetComp<CompACPipeConsumer>();
+            var pipe = cachedPipe ?? (cachedPipe = parent.GetComp<CompACPipeConsumer>());
             bool pipeBoost = pipe != null && pipe.ConsumeForTicks(200, true);
             lastDensityPct = Mathf.RoundToInt(avgDensity * 100f);
 
