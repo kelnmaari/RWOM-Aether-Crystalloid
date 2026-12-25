@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} は血液ではなく珪素マトリクス構造のため、ヘモゲンを吸引できません。</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>エーテル共鳴（濃度 {0}%）</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>優勢気流: {0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>純粋マナ — 均衡したマナ気流と研ぎ澄まされた意識。</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>アニマの恩寵 — 岩質再生が加速し、心が穏やかになる。</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>野生エーテル — 呪文の威力が増幅されるが、過負荷の圧力も高まる。</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>死霊瘴気 — 生体組織には有害だが、闇・エクリアの力と共鳴する。</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>虚空霞 — 精神に不安定な負荷をかけるが、エーテル昇天の成長を早める。</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>エーテル希薄地帯 — 岩質霊液の治癒が鈍くなる。</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>過負荷耐性ボーナス: +80%（上限: {0}%）</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>そのセルには結晶ノードを召喚できません。</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>これ以上シータ・プリズムを召喚できません（同時起動上限: {0}）。</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>エーテル流システム無効（中立モード）。</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>エーテル: {0} / {1}（{2}）</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>未加圧 — エーテル: {0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>共鳴結晶が最低 {0} 個装填されている必要があります。</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>次の {0} 生成まで: {1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>環境エーテル濃度: {0}%</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>エーテル測定値: {0}% — {1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>接続構築体: {0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>次の結晶成長まで: {0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>アニマ培養: {0}%</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>培養槽からアニマ・プリズムが誕生しました！</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>汚染されたエーテルが培養槽を歪め、敵対的なプリズムが誕生しました！</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>エクリアの生贄には、術者以外の生存している人間型ポーンを対象にする必要があります。</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>エクリアのモノリス（Royalty未導入時は共鳴尖塔）を対象に指定してください。</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>このエクリスはすでに「エクリアの秘儀」の残響を最大数（5）吸収しています。</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>対象地点または術者の所持品にエクリアの欠片が必要です。</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>エクリア創世</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} は生のエーテルをエクリアの欠片に注ぎ込み、新たなエーテル結晶体 {PAWN_labelShort} を創り出しました。</TM_AC_Genesis_LetterText>
+</LanguageData>

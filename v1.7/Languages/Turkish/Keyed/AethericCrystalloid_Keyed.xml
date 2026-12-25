@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} kan yerine silika matris biyolojisine sahiptir ve hemojen için beslenilemez.</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>Eter Rezonansı (%{0} yoğunluk)</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>Baskın akış: {0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>Saf Mana — dengeli mana akışı ve yükselmiş bilinç.</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>Anima Lütfu — hızlanmış litik yenilenme ve sakin zihin.</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>Vahşi Eter — güçlenmiş büyü kuvveti, artmış aşırı yük baskısı.</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>Nekrotik Miazma — canlı dokulara sert davranır, karanlık/Ekria gücüyle rezonansa girer.</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>Hiçlik Sisi — kararsız zihin gerilimi, Eter Yükselişi gelişimini hızlandırır.</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>Eterden yoksun bölge — litik ikor yavaş iyileşir.</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>Aşırı yük toleransı bonusu: +%80 (sınır: %{0})</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>Bu karede bir kristal düğümü oluşturulamıyor.</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>Başka bir Teta Prizması çağrılamıyor (maks. {0} etkin).</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>Eter Akışı devre dışı (nötr mod).</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>Eter: {0} / {1} ({2})</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>Basınçsız — Eter: {0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>En az {0} rezonans kristali yüklenmesi gerekiyor.</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>Sonraki {0} için kalan: {1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>Ortam Eter yoğunluğu: %{0}</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>Eter okuması: %{0} — {1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>Bağlı yapılar: {0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>Sonraki kristal büyümesine kalan: {0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>Anima kuluçkası: %{0}</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>Kuluçkadan bir Anima Prizması çıktı!</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>Bozulmuş Eter kuluçkayı çarpıttı — düşman bir Prizma ortaya çıktı!</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>Ekria Kurbanı, büyücü dışında canlı ve insansı bir hedef gerektirir.</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>Bir Ekria Monoliti (veya Royalty olmadan bir Rezonans Dikilitaşı) hedefleyin.</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>Bu Ekris, Ekria Sırlarının azami yankısını (5) zaten özümsedi.</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>Hedefte veya büyücünün envanterinde bir Ekria Parçası gerektirir.</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>Ekria Yaratılışı</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} bir Ekria Parçasına ham Eter akıttı ve yeni bir Eter Kristaloiti şekillendirdi: {PAWN_labelShort}.</TM_AC_Genesis_LetterText>
+</LanguageData>

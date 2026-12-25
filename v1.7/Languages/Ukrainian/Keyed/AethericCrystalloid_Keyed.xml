@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} має кремнієву матричну біологію замість крові й не може бути джерелом гемогену.</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>Резонанс ефіру (щільність {0}%)</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>Домінантний потік: {0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>Чиста мана — врівноважений потік мани та підвищена свідомість.</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>Благодать Аніми — прискорена кам’яна регенерація та спокійний розум.</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>Дикий ефір — посилена міць заклинань, підвищений тиск перевантаження.</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>Некротичні міазми — суворі до живих тканин, резонують із темною/екріанською силою.</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>Серпанок Порожнечі — нестабільне навантаження на розум, прискорює ріст Ефірного Вознесіння.</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>Зона без ефіру — кам’яний іхор загоюється повільно.</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>Бонус стійкості до перевантаження: +80% (межа: {0}%)</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>Неможливо створити кристалічний вузол на цій клітинці.</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>Неможливо призвати ще одну Тета-призму (максимум активних: {0}).</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>Систему Aether Flow вимкнено (нейтральний режим).</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>Ефір: {0} / {1} ({2})</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>Немає тиску — Ефір: {0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>Потрібен щонайменше {0} завантажений резонансний кристал.</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>Наступний {0} через: {1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>Щільність довколишнього ефіру: {0}%</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>Показник ефіру: {0}% — {1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>Прив’язані конструкти: {0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>Наступний ріст кристалу через: {0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>Інкубація Аніми: {0}%</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>З інкубатора з’явилася Призма Аніми!</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>Спотворений ефір деформував інкубатор — з’явилася ворожа Призма!</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>Екріанське жертвопринесення потребує живої людиноподібної цілі, окрім самого чаклуна.</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>Оберіть ціллю Екріанський моноліт (або Шпиль резонансу без доповнення Royalty).</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>Цей Екріс уже поглинув максимальну кількість відлунь Екріанських таємниць (5).</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>Потрібен Екріанський уламок біля цілі або в інвентарі чаклуна.</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>Екріанське творення</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} влив сирий ефір в Екріанський уламок і сформував нового Ефірного кристалоїда: {PAWN_labelShort}.</TM_AC_Genesis_LetterText>
+</LanguageData>

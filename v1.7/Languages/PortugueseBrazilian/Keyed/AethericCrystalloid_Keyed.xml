@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} possui biologia de matriz de sílica em vez de sangue e não pode ser usado para drenar hemogênio.</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>Ressonância de Éter ({0}% de densidade)</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>Fluxo dominante: {0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>Mana Puro — fluxo de mana equilibrado e consciência elevada.</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>Graça de Anima — regeneração lítica acelerada e mente calma.</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>Surto Selvagem — poder de feitiços amplificado e pressão de sobrecarga elevada.</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>Miasma Necrótico — severo para tecidos vivos, ressoa com poder sombrio/Ekriano.</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>Névoa do Vazio — tensão mental instável, acelera o crescimento da Ascensão Etérea.</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>Zona carente de Éter — o icor lítico cicatriza lentamente.</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>Bônus de tolerância à sobrecarga: +80% (limite: {0}%)</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>Não é possível conjurar um nó de cristal nessa célula.</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>Não é possível invocar outro Prisma Teta (máx. {0} ativos).</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>Fluxo de Éter desativado (modo neutro).</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>Éter: {0} / {1} ({2})</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>Despressurizado — Éter: {0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>Precisa de pelo menos {0} cristal ressonante carregado.</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>Próximo {0} em: {1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>Densidade ambiente de Éter: {0}%</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>Leitura de Éter: {0}% — {1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>Construtos vinculados: {0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>Próximo crescimento de cristal em: {0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>Incubação de Anima: {0}%</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>Um Prisma de Anima emergiu da incubadora!</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>Éter corrompido distorceu a incubadora — um Prisma hostil emergiu!</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>O Sacrifício Ekriano exige um alvo humanoide vivo que não seja o conjurador.</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>Mire em um Monólito Ekriano (ou Pináculo de Ressonância sem Royalty).</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>Este Ekris já absorveu o máximo de ecos dos Segredos Ekrianos (5).</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>Requer um Fragmento Ekriano no alvo ou no inventário do conjurador.</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>Gênese Ekriana</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} despejou Éter bruto em um Fragmento Ekriano e moldou um novo Cristaloide Etéreo: {PAWN_labelShort}.</TM_AC_Genesis_LetterText>
+</LanguageData>

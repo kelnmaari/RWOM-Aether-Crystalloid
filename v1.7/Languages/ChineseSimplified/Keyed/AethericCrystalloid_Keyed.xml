@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AC_NoHemogenFeed>{PAWN_labelShort} 拥有硅质晶阵生理结构而非血液，无法被吸取血原。</TM_AC_NoHemogenFeed>
+  <TM_AC_Resonance_TipHeader>以太共鸣（密度 {0}%）</TM_AC_Resonance_TipHeader>
+  <TM_AC_Resonance_Fluid>主导流体：{0}</TM_AC_Resonance_Fluid>
+  <TM_AC_Resonance_Pure>纯净魔力——法力流动平衡，意识提升。</TM_AC_Resonance_Pure>
+  <TM_AC_Resonance_Anima>仙灵恩泽——岩质再生加速，心境平和。</TM_AC_Resonance_Anima>
+  <TM_AC_Resonance_Wild>狂野涌动——法术威力增强，过载压力升高。</TM_AC_Resonance_Wild>
+  <TM_AC_Resonance_Necrotic>死灵瘴气——对活体组织具有侵蚀性，与黑暗/艾克里安之力共鸣。</TM_AC_Resonance_Necrotic>
+  <TM_AC_Resonance_Void>虚空迷雾——心智负担不稳定，加速以太飞升成长。</TM_AC_Resonance_Void>
+  <TM_AC_Resonance_Dead>以太匮乏区——岩质灵液愈合迟缓。</TM_AC_Resonance_Dead>
+  <TM_AC_Resonance_OverloadLimit>过载耐受加成：+80%（上限：{0}%）</TM_AC_Resonance_OverloadLimit>
+  <TM_AC_Conjure_Blocked>无法在该格召唤水晶节点。</TM_AC_Conjure_Blocked>
+  <TM_AC_Prism_CapReached>无法再召唤额外的西塔棱镜（最多同时激活 {0} 个）。</TM_AC_Prism_CapReached>
+  <TM_AC_Status_FlowDisabled>以太流已禁用（中性模式）。</TM_AC_Status_FlowDisabled>
+  <TM_AC_Status_Pressurized>以太：{0} / {1}（{2}）</TM_AC_Status_Pressurized>
+  <TM_AC_Status_Unpressurized>未加压——以太：{0} / {1}</TM_AC_Status_Unpressurized>
+  <TM_AC_Refiner_NeedFuel>需要至少装填 {0} 枚共鸣水晶。</TM_AC_Refiner_NeedFuel>
+  <TM_AC_Refiner_NextBatch>下一批 {0} 剩余：{1}</TM_AC_Refiner_NextBatch>
+  <TM_AC_Power_AmbientReadout>环境以太密度：{0}%</TM_AC_Power_AmbientReadout>
+  <TM_AC_Lens_Readout>以太读数：{0}%——{1}</TM_AC_Lens_Readout>
+  <TM_AC_Hub_Status>绑定构装体：{0} / {1}</TM_AC_Hub_Status>
+  <TM_AC_AnimaPrism_NextDrop>下次结晶生长剩余：{0}</TM_AC_AnimaPrism_NextDrop>
+  <TM_AC_Incubator_Progress>灵树孵化进度：{0}%</TM_AC_Incubator_Progress>
+  <TM_AC_Incubator_Hatched>一只灵树棱镜已从孵化器中诞生！</TM_AC_Incubator_Hatched>
+  <TM_AC_Incubator_Corrupted>腐化以太扭曲了孵化器——诞生了一只敌对棱镜！</TM_AC_Incubator_Corrupted>
+  <TM_AC_Sacrifice_Invalid>艾克里安献祭需要除施法者外的一名存活类人目标。</TM_AC_Sacrifice_Invalid>
+  <TM_AC_Commune_NeedMonolith>请以艾克里安方尖碑（未安装皇权 DLC 时为共鸣尖塔）为目标。</TM_AC_Commune_NeedMonolith>
+  <TM_AC_Commune_MaxStacks>该艾克里斯已吸收艾克里安秘辛回响的上限（5 层）。</TM_AC_Commune_MaxStacks>
+  <TM_AC_NeedEkrianShard>需要目标处或施法者背包中存在一枚艾克里安碎片。</TM_AC_NeedEkrianShard>
+  <TM_AC_Genesis_LetterLabel>艾克里安创生</TM_AC_Genesis_LetterLabel>
+  <TM_AC_Genesis_LetterText>{CASTER_labelShort} 将原始以太注入艾克里安碎片，塑造成了一名新的以太晶灵：{PAWN_labelShort}。</TM_AC_Genesis_LetterText>
+</LanguageData>
